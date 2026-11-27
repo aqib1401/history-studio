@@ -1,0 +1,53 @@
+name: Bake-off (Kaggle GPU)
+on:
+  workflow_dispatch:
+  push:
+    paths: ["bakeoff/kernel/**", ".github/workflows/bakeoff.yml"]
+concurrency: { group: bakeoff, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          pip install -q "kaggle>=1.8" pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          kaggle --version
+      - name: Push kernel to Kaggle (GPU)
+        run: |
+          SLUG="$KAGGLE_USERNAME/history-studio-bakeoff"
+          cat > bakeoff/kernel/kernel-metadata.json <<JSON
+          {"id": "$SLUG", "title": "history-studio-bakeoff", "code_file": "bakeoff_kernel.py",
+           "language": "python", "kernel_type": "script", "is_private": true,
+           "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4",
+           "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p bakeoff/kernel
+      - name: Wait for Kaggle run
+        run: |
+          SLUG="$KAGGLE_USERNAME/history-studio-bakeoff"
+          for i in $(seq 1 300); do
+            s=$(kaggle kernels status "$SLUG" 2>&1 | tail -1); echo "$(date +%H:%M) $s"
+            case "$s" in *COMPLETE*|*complete*|*ERROR*|*error*|*CANCEL*|*cancel*) break;; esac
+            sleep 60
+          done
+      - name: Download outputs
+        run: |
+          mkdir -p kout && kaggle kernels output "$KAGGLE_USERNAME/history-studio-bakeoff" -p kout || true
+          find kout -maxdepth 2 | head -50
+      - name: Build comparison files
+        run: python3 bakeoff/collect.py kout bakeoff/results
+      - name: Commit results
+        run: |
+          git config user.name "History Studio Bot" && git config user.email "bot@history-studio.local"
+          git add bakeoff/results && git commit -m "bake-off results" || echo "nothing new"
+          git pull --rebase -q && git push -q
