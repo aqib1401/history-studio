@@ -21,6 +21,7 @@ OUT = EP / "images"; OUT.mkdir(exist_ok=True)
 ACC, TOK = os.environ.get("CLOUDFLARE_ACCOUNT_ID", ""), os.environ.get("CLOUDFLARE_API_TOKEN", "")
 URL = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{STYLE['model']}"
 STYLE_REF = "s01"
+USE_STYLE_REF = STYLE.get("use_style_ref", True)
 
 def ref_bytes(shot_id):
     """Reference images must be under 512x512."""
@@ -34,7 +35,7 @@ def build_prompt(shot):
     for k, v in SB.get("cast", {}).items():
         p = p.replace("{" + k + "}", v)
     notes = []
-    if shot["id"] != STYLE_REF and (OUT / f"{STYLE_REF}.jpg").exists():
+    if USE_STYLE_REF and shot["id"] != STYLE_REF and (OUT / f"{STYLE_REF}.jpg").exists():
         notes.append(STYLE["style_ref_note"])
     if shot.get("ref"):
         notes.append(STYLE["char_ref_note"])
@@ -44,10 +45,10 @@ def generate(shot):
     seed = int(hashlib.md5(shot["id"].encode()).hexdigest()[:6], 16)
     data = {"prompt": build_prompt(shot), "width": str(STYLE["width"]), "height": str(STYLE["height"]), "seed": str(seed)}
     files = {}
-    if shot["id"] != STYLE_REF and (OUT / f"{STYLE_REF}.jpg").exists():
+    if USE_STYLE_REF and shot["id"] != STYLE_REF and (OUT / f"{STYLE_REF}.jpg").exists():
         files["input_image_0"] = ("style.jpg", ref_bytes(STYLE_REF), "image/jpeg")
     if shot.get("ref"):
-        files["input_image_1"] = ("char.jpg", ref_bytes(shot["ref"]), "image/jpeg")
+        files["input_image_1" if "input_image_0" in files else "input_image_0"] = ("char.jpg", ref_bytes(shot["ref"]), "image/jpeg")
     for attempt in range(4):
         # multipart even without files: the model only accepts multipart/form-data
         parts = {k: (None, v) for k, v in data.items()}

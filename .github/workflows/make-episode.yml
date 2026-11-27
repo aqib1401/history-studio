@@ -53,9 +53,10 @@ jobs:
         if: hashFiles(format('{0}/out/*.mp4', env.EP)) != ''
         uses: actions/upload-artifact@v4
         with: { name: video, path: "${{ env.EP }}/out/*.mp4", retention-days: 14 }
-      - name: Commit preview video
+      - name: Commit compressed preview
         run: |
-          f=$(ls $EP/out/*.mp4 2>/dev/null | head -1) || true
-          if [ -n "$f" ] && [ $(stat -c%s "$f") -lt 95000000 ]; then
-            git add "$f" && git commit -m "$EP: render" && git pull --rebase -q && git push -q
+          f=$(ls $EP/out/*.mp4 2>/dev/null | grep -v _preview | head -1) || true
+          if [ -n "$f" ]; then
+            ffmpeg -v error -y -i "$f" -c:v libx264 -preset veryfast -crf 24 -c:a aac -b:a 160k "${f%.mp4}_preview.mp4"
+            git add "${f%.mp4}_preview.mp4" && git commit -m "$EP: preview render" && git pull --rebase -q && git push -q
           fi

@@ -15,7 +15,7 @@
    "at": 0,
    "type": "image",
    "motion": "push_in",
-   "prompt": "a grand royal caravan leaving a West African city at dawn, a tall mud-brick mosque with wooden beams sticking out of its walls and pointed towers, hundreds of camels and horses, people in white and indigo robes, golden banners, warm orange sunrise, wide cinematic shot",
+   "prompt": "a grand royal caravan leaving the walled city of Niani in the Mali Empire at dawn, West African Sudano-Sahelian adobe architecture like the Great Mosque of Djenne: smooth rounded sand-coloured mud-plaster walls, rows of wooden beams sticking out of the walls, tall cone-topped buttresses, flat roofs; absolutely no stone castles, no European towers, hundreds of camels and horses, people in white and indigo robes, golden banners, warm orange sunrise, wide cinematic shot",
    "overlay": {
     "kind": "year",
     "text": "1324",
@@ -93,7 +93,7 @@
    "at": "and attendants carrying",
    "type": "image",
    "motion": "push_in",
-   "prompt": "a row of attendants in white robes walking through the desert, each carrying a tall staff of solid shining gold, sunlight glinting on the gold, camels behind them, medium shot"
+   "prompt": "a row of attendants in white robes walking across open desert dunes, each carrying a tall staff of solid shining gold, sunlight glinting on the gold, camels loaded with chests behind them, empty desert horizon, medium shot"
   },
   {
    "id": "s07",
@@ -147,7 +147,7 @@
    "at": "and Mansa Musa started",
    "type": "image",
    "motion": "pan_left",
-   "prompt": "medieval Cairo in the 1300s seen from outside the city walls, many minarets and domes, the Nile river with sailing boats, a huge caravan with camels arriving at a tall stone city gate, crowds watching, golden afternoon light",
+   "prompt": "medieval Cairo in the 1300s seen from the Nile, slender Mamluk stone minarets and ribbed domes, the Citadel on a hill, flat-roofed houses, sailing boats on the river, a long caravan of camels arriving along the riverbank, golden afternoon light",
    "overlay": {
     "kind": "chip",
     "text": "CAIRO, EGYPT",
@@ -167,7 +167,7 @@
    "at": "to the poor",
    "type": "image",
    "motion": "pan_right",
-   "prompt": "a busy street in medieval Cairo full of happy people holding up gold coins, a scholar in a turban with a gold piece in his palm, an official in fine robes weighing gold on a balance scale, a poor man astonished by a gold nugget, arches and minarets behind"
+   "prompt": "a busy covered bazaar street in medieval Mamluk Cairo full of happy people holding up gold coins, a scholar in a turban with a gold piece in his palm, an official in fine robes weighing gold on a balance scale, a poor man astonished by a gold nugget, carved wooden mashrabiya windows and pointed stone arches"
   },
   {
    "id": "s11",
@@ -191,14 +191,14 @@
    "type": "image",
    "motion": "pan_right",
    "ref": "s02",
-   "prompt": "the same king from the reference image riding a camel back across the desert at the head of his caravan, accompanied by scholars in robes carrying books and scrolls and an architect holding rolled building plans, sunset"
+   "prompt": "the same king from the reference image riding a camel across open desert dunes at the head of his caravan, scholars in robes on camels behind him carrying books and scrolls, an architect holding rolled building plans, sunset, no buildings"
   },
   {
    "id": "s14",
    "at": "and helped turn Timbuktu",
    "type": "image",
    "motion": "tilt_up",
-   "prompt": "the great mud-brick Djinguereber mosque of Timbuktu with wooden beams projecting from its earthen walls and a tall pyramid-shaped tower, students and scholars in robes gathered in the sandy square, clear blue sky",
+   "prompt": "the Djinguereber mosque of Timbuktu, West African Sudano-Sahelian adobe architecture like the Great Mosque of Djenne: smooth rounded sand-coloured mud-plaster walls, rows of wooden beams sticking out of the walls, tall cone-topped buttresses, flat roofs; absolutely no stone castles, no European towers, a squat pyramid-shaped mud minaret bristling with wooden beams, students and scholars in robes sitting in the sandy courtyard with wooden writing boards, clear blue sky",
    "overlay": {
     "kind": "chip",
     "text": "TIMBUKTU",

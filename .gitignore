@@ -2,3 +2,5 @@ episodes/*/film/
 .hyperframes/
 __pycache__/
 .DS_Store
+episodes/*/out/*.mp4
+!episodes/*/out/*_preview.mp4

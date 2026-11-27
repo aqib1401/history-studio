@@ -5,5 +5,7 @@
   "prefix": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition.",
   "suffix": "No text, no letters, no captions, no watermark, no signature, no border.",
   "style_ref_note": "Image 0 is the style reference: match its art style, line work, shading and colour palette exactly.",
-  "char_ref_note": "Image 1 shows the main character: keep the exact same face, beard, skin tone, turban and clothing."
+  "char_ref_note": "The reference image shows the main character: keep the exact same face, beard, skin tone, turban and clothing.",
+  "use_style_ref": false,
+  "style_ref_note_doc": "Off by default: a scene used as style reference also copies its buildings and composition. The shared prefix keeps the look consistent."
 }
