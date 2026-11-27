@@ -1,0 +1,200 @@
+{
+ "title": "Tariq ibn Ziyad and the Rock of Gibraltar",
+ "voice_offset": 0.5,
+ "tail": 4.5,
+ "music": {
+  "track": "fate.mp3",
+  "volume": 0.13
+ },
+ "cast": {
+  "tariq": "a lean bearded North African Berber general in his forties with warm brown skin and a short black beard, a white turban with a long tail, a dark red cloak over a sand-coloured tunic, a leather belt with a curved sword"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "at": 0,
+   "type": "image",
+   "motion": "parallax_in",
+   "prompt": "{tariq} seen from behind and slightly to the side, standing on a rocky cliff edge at dawn, holding a tall spear with a green pennant, looking across a calm blue sea toward a distant hazy coastline with a tall rock on the horizon, soft golden sunrise, small army camp with tents on the cliff behind him",
+   "overlay": {
+    "kind": "year",
+    "text": "711 AD",
+    "sub": "NORTH AFRICA",
+    "at": "seven hundred and eleven"
+   }
+  },
+  {
+   "id": "s02",
+   "at": "His name was",
+   "type": "image",
+   "motion": "push_in",
+   "ref_role": "tariq_master",
+   "prompt": "portrait of {tariq}, three-quarter view, calm determined expression, standing in front of a military camp with tents and banners, warm morning light, medium close-up",
+   "overlay": {
+    "kind": "name",
+    "text": "TARIQ IBN ZIYAD",
+    "sub": "Berber commander, c. 670 – 720",
+    "at": "Tariq ibn Ziyad"
+   }
+  },
+  {
+   "id": "s03",
+   "at": "serving the Umayyad",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a large army camp of the Umayyad Caliphate on the North African coast, rows of tents, white and green banners, horses, soldiers with round shields and spears gathered in groups, a stone fortress on a hill, wide shot, morning"
+  },
+  {
+   "id": "s04",
+   "at": "Across fourteen",
+   "type": "map",
+   "view": "strait",
+   "labels": [
+    "EUROPE@fourteen+0.9",
+    "AFRICA@Across"
+   ],
+   "ruler": "fourteen"
+  },
+  {
+   "id": "s05",
+   "at": "In Hispania",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a tense meeting of Visigothic nobles in a dim stone hall, bearded men in fur-trimmed cloaks and simple iron crowns arguing and pointing at each other around a long wooden table, an empty throne in the background, a golden crown lying on the table, candlelight, dramatic",
+   "overlay": {
+    "kind": "chip",
+    "text": "VISIGOTHIC HISPANIA",
+    "at": "In Hispania"
+   }
+  },
+  {
+   "id": "s06",
+   "at": "Tariq saw his chance",
+   "type": "image",
+   "motion": "push_in_fast",
+   "ref": "s02",
+   "prompt": "close-up of the same general from the reference image, narrowing his eyes with a slight confident smile, looking off to the right, sea breeze moving his turban tail, golden light"
+  },
+  {
+   "id": "s07",
+   "at": "He crossed with",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "a fleet of small wooden boats with white triangular lateen sails crossing a blue strait at dawn, packed with soldiers holding spears and round shields, green pennants, gentle waves, a tall rocky mountain rising from the sea ahead, wide cinematic shot",
+   "overlay": {
+    "kind": "chip",
+    "text": "~7,000 MEN",
+    "at": "seven thousand"
+   }
+  },
+  {
+   "id": "s08",
+   "at": "and landed beneath",
+   "type": "image",
+   "motion": "tilt_up",
+   "prompt": "the huge limestone Rock of Gibraltar seen from the sea, a steep pale grey cliff with green scrub, wooden boats with lateen sails landing on a sandy beach at its foot, small soldiers wading ashore, warm afternoon light, wide shot"
+  },
+  {
+   "id": "s09",
+   "at": "That rock still",
+   "type": "title",
+   "bg": "s08",
+   "arabic": "جبل طارق",
+   "name": "JABAL TARIQ",
+   "name_at": "Jabal Tariq",
+   "final": "GIBRALTAR",
+   "final_at": "Gibraltar"
+  },
+  {
+   "id": "s10",
+   "at": "That summer",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "King Roderic of the Visigoths, an older bearded king with a heavy gold crown and a long blue cloak over iron armour, sitting on a white horse on a hillside, proud and stern, his army's banners behind him, a river valley below, summer",
+   "overlay": {
+    "kind": "name",
+    "text": "KING RODERIC",
+    "sub": "Last king of the Visigoths",
+    "at": "he met the"
+   }
+  },
+  {
+   "id": "s11",
+   "at": "The king's army",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "a huge Visigothic army in long ranks filling the hills, thousands of soldiers with tall spears, kite shields and banners, cavalry on the flanks, seen from a distance, dust in the air, overwhelming numbers"
+  },
+  {
+   "id": "s12",
+   "at": "It didn't matter",
+   "type": "image",
+   "motion": "push_in_fast",
+   "ref": "s02",
+   "prompt": "the same general from the reference image riding at the front of a cavalry charge, spear lowered, turban tail and red cloak flying, horsemen behind him, dust, dynamic action"
+  },
+  {
+   "id": "s13",
+   "at": "Roderic's forces broke",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "an abandoned battlefield by a river at dusk, a dented golden crown lying in the mud at the water's edge, broken spears and a torn blue banner, no people, quiet and sombre, orange sky"
+  },
+  {
+   "id": "s14",
+   "at": "and the road north",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "an old Roman stone road winding north through rolling dry Spanish hills with olive trees, a column of horsemen with green banners riding along it into the distance, a walled city far away on a hill, late afternoon"
+  },
+  {
+   "id": "s15",
+   "at": "Within a few years",
+   "type": "map",
+   "view": "iberia",
+   "spread": "Within a few years",
+   "label": "AL-ANDALUS@They called it",
+   "years": "For nearly eight hundred"
+  },
+  {
+   "id": "s17",
+   "at": "one of the richest",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "scholars in a grand library of al-Andalus, men in robes and turbans reading manuscripts at low tables, shelves full of books and scrolls, a brass astrolabe, hanging oil lamps, horseshoe arches, warm golden light"
+  },
+  {
+   "id": "s18",
+   "at": "with Cordoba",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "interior of the Great Mosque of Cordoba, endless rows of columns with red and white striped double horseshoe arches, soft light falling across the stone floor, a few small figures walking, majestic and calm",
+   "overlay": {
+    "kind": "chip",
+    "text": "CÓRDOBA",
+    "at": "Cordoba"
+   }
+  },
+  {
+   "id": "s19",
+   "at": "And it all began",
+   "type": "image",
+   "motion": "push_in",
+   "ref": "s02",
+   "prompt": "the same general from the reference image standing at the bow of a wooden boat with a white lateen sail, looking ahead across the sea at dawn, a tall rock rising on the horizon, calm and resolute"
+  },
+  {
+   "id": "s20",
+   "at": "one rock that still",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "the Rock of Gibraltar at sunset seen from across the bay, a towering pale limestone mountain glowing orange and pink, calm sea with gentle reflections, a few small boats, peaceful and epic",
+   "overlay": {
+    "kind": "end",
+    "text": "GIBRALTAR",
+    "sub": "Jabal Tariq · 711",
+    "at": "remembers his name"
+   }
+  }
+ ]
+}

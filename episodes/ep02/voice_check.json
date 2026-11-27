@@ -1,0 +1,104 @@
+[
+ {
+  "text": "In the year seven hundred and eleven, a general stood at the very edge of Africa.",
+  "heard": "In the year 711, a general stood at the very edge of Africa.",
+  "recall": 0.92,
+  "ok": true
+ },
+ {
+  "text": "His name was Tariq ibn Ziyad, a Berber commander serving the Umayyad Caliphate.",
+  "heard": "His name was Tariq Ibn Ziad, a Berber commander serving the Umayyad Caliphate.",
+  "recall": 0.92,
+  "ok": true
+ },
+ {
+  "text": "Across fourteen kilometres of water lay Europe, and a kingdom tearing itself apart.",
+  "heard": "across 14 kilometres of water lay Europe, and a kingdom tearing itself apart.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "In Hispania, the Visigoth nobles were fighting over their own crown.",
+  "heard": "In his pania, the Visigoth nobles were fighting over their own crown.",
+  "recall": 0.91,
+  "ok": true
+ },
+ {
+  "text": "Tariq saw his chance.",
+  "heard": "Tareks saw his chance.",
+  "recall": 0.75,
+  "ok": true
+ },
+ {
+  "text": "He crossed with around seven thousand men, and landed beneath a great rock.",
+  "heard": "He crossed with around 7,000 men and landed beneath a great rock.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "That rock still carries his name.",
+  "heard": "that rock still carries his name.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "Jabal Tariq.",
+  "heard": "Jabbell Tariq",
+  "recall": 0.5,
+  "ok": false
+ },
+ {
+  "text": "Today, we call it Gibraltar.",
+  "heard": "Today we call it Gibraltar.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "That summer, by the Guadalete River, he met the Visigothic king, Roderic.",
+  "heard": "That summer by the Guadalite River, he met the Visigothic King, Roderic.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "The king's army was far larger.",
+  "heard": "The King's army was far larger.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "It didn't matter.",
+  "heard": "It didn't matter.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "Roderic's forces broke, the king was never seen again, and the road north lay open.",
+  "heard": "Roderics forces broke. The king was never seen again and the road north lay open.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "Within a few years, almost the whole peninsula was under Muslim rule.",
+  "heard": "Within a few years, almost the whole peninsula was under Muslim rule.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "They called it al-Andalus.",
+  "heard": "They called it \"Alandalus\".",
+  "recall": 0.6,
+  "ok": false
+ },
+ {
+  "text": "For nearly eight hundred years, it would be one of the richest and most learned corners of Europe, with Cordoba as its jewel.",
+  "heard": "For nearly 800 years, it would be one of the richest and most learned corners of Europe, with Cordoba as its jewel.",
+  "recall": 1.0,
+  "ok": true
+ },
+ {
+  "text": "And it all began with one crossing, and one rock that still remembers his name.",
+  "heard": "and it all began with one crossing and one rock that still remembers his name.",
+  "recall": 1.0,
+  "ok": true
+ }
+]

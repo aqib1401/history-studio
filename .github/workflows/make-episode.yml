@@ -1,0 +1,61 @@
+name: Make episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder (e.g. ep01)"
+        default: "ep01"
+  push:
+    paths: ["episodes/*/storyboard.json", ".github/workflows/make-episode.yml"]
+concurrency: { group: make-episode, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      EP: episodes/${{ github.event.inputs.episode || 'ep01' }}
+      DO_NOT_TRACK: "1"
+      HYPERFRAMES_SKIP_SKILLS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q requests pillow "rembg[cpu]"
+          npm i -g hyperframes@0.9.103 > /dev/null
+      - name: Generate images (Cloudflare Workers AI, free allowance)
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 tools/gen_images.py "$EP"
+      - name: Cut out subjects for parallax shots
+        run: python3 tools/cutout.py "$EP"
+      - name: Commit images (so a partial day is never lost)
+        run: |
+          git config user.name "History Studio Bot" && git config user.email "bot@history-studio.local"
+          git add "$EP/images" && git commit -m "$EP: images" || echo "no new images"
+          git pull --rebase -q && git push -q || true
+      - name: Render (only when every image exists)
+        run: |
+          if python3 -c "import json,sys;sys.exit(1 if json.load(open('$EP/images/_status.json'))['missing'] else 0)"; then
+            python3 tools/build_film.py "$EP"
+            mkdir -p "$EP/out"
+            cd "$EP/film" && hyperframes render -q delivery -o "../out/$(basename $EP).mp4"
+          else
+            echo "Images still missing (daily free limit?) - re-run tomorrow to finish."
+          fi
+      - name: Upload video
+        if: hashFiles(format('{0}/out/*.mp4', env.EP)) != ''
+        uses: actions/upload-artifact@v4
+        with: { name: video, path: "${{ env.EP }}/out/*.mp4", retention-days: 14 }
+      - name: Commit preview video
+        run: |
+          f=$(ls $EP/out/*.mp4 2>/dev/null | head -1) || true
+          if [ -n "$f" ] && [ $(stat -c%s "$f") -lt 95000000 ]; then
+            git add "$f" && git commit -m "$EP: render" && git pull --rebase -q && git push -q
+          fi

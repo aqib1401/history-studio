@@ -1,0 +1,229 @@
+{
+ "title": "Mansa Musa: the king who crashed the price of gold",
+ "voice_offset": 0.5,
+ "tail": 4.5,
+ "music": {
+  "track": "destiny.mp3",
+  "volume": 0.12
+ },
+ "cast": {
+  "musa": "Mansa Musa, a regal West African king in his thirties with dark brown skin and a short neat black beard, wearing a tall white turban wrapped with gold bands, flowing robes of deep green and gold, heavy gold necklaces and bracelets"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "at": 0,
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a grand royal caravan leaving a West African city at dawn, a tall mud-brick mosque with wooden beams sticking out of its walls and pointed towers, hundreds of camels and horses, people in white and indigo robes, golden banners, warm orange sunrise, wide cinematic shot",
+   "overlay": {
+    "kind": "year",
+    "text": "1324",
+    "sub": "MALI EMPIRE, WEST AFRICA",
+    "at": "thirteen twenty-four"
+   }
+  },
+  {
+   "id": "s02",
+   "at": "His name was",
+   "type": "image",
+   "motion": "parallax_in",
+   "ref_role": "master",
+   "prompt": "portrait of {musa} sitting on a carved wooden throne under a gold and green canopy, calm and confident expression, three-quarter view, medium shot, a royal court with pillars behind him",
+   "overlay": {
+    "kind": "name",
+    "text": "MANSA MUSA",
+    "sub": "Ruler of the Mali Empire, c. 1312 – 1337",
+    "at": "Mansa Musa"
+   }
+  },
+  {
+   "id": "s03",
+   "at": "the richest man",
+   "type": "image",
+   "motion": "push_in_fast",
+   "ref": "s02",
+   "prompt": "the same king from the reference image holding up a large shining gold nugget in one hand and a golden sceptre in the other, gold coins and gold dust piled around his throne, warm glowing light, low angle"
+  },
+  {
+   "id": "s04",
+   "at": "Mali sat on",
+   "type": "route",
+   "map": "sahara",
+   "camera": {
+    "focus": "mali",
+    "from": 1.9,
+    "to": 1.6
+   },
+   "region": {
+    "center": "mali",
+    "rx": 230,
+    "ry": 150,
+    "at": "Mali sat on"
+   },
+   "area_labels": [
+    {
+     "pt": "mali",
+     "label": "MALI EMPIRE",
+     "size": 56,
+     "color": "#FFF6E2",
+     "opacity": 1,
+     "at": "Mali sat on+0.4"
+    }
+   ],
+   "markers": [
+    {
+     "pt": "niani",
+     "label": "GOLD FIELDS",
+     "size": 46,
+     "side": "left",
+     "at": "largest gold fields"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "at": "Chroniclers described",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "an enormous caravan crossing golden desert dunes, a long line of camels loaded with chests and sacks of gold, thousands of travellers on foot and on horseback, banners, dust, the line stretching to the horizon, wide shot, afternoon"
+  },
+  {
+   "id": "s06",
+   "at": "and attendants carrying",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a row of attendants in white robes walking through the desert, each carrying a tall staff of solid shining gold, sunlight glinting on the gold, camels behind them, medium shot"
+  },
+  {
+   "id": "s07",
+   "at": "For months they crossed",
+   "type": "route",
+   "map": "sahara",
+   "camera": {
+    "focus": "sahara",
+    "from": 1.15,
+    "to": 1.0
+   },
+   "route": {
+    "points": [
+     "niani",
+     "walata",
+     "tuat",
+     "cairo"
+    ],
+    "from": "For months",
+    "to": "reached Cairo+0.2"
+   },
+   "area_labels": [
+    {
+     "pt": "sahara",
+     "label": "SAHARA",
+     "size": 120,
+     "at": "the Sahara"
+    }
+   ],
+   "markers": [
+    {
+     "pt": "niani",
+     "label": "MALI",
+     "side": "left",
+     "at": "For months"
+    },
+    {
+     "pt": "cairo",
+     "label": "CAIRO",
+     "at": "Then they reached"
+    },
+    {
+     "pt": "mecca",
+     "label": "MECCA",
+     "at": "reached Cairo"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "at": "and Mansa Musa started",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "medieval Cairo in the 1300s seen from outside the city walls, many minarets and domes, the Nile river with sailing boats, a huge caravan with camels arriving at a tall stone city gate, crowds watching, golden afternoon light",
+   "overlay": {
+    "kind": "chip",
+    "text": "CAIRO, EGYPT",
+    "at": "and Mansa Musa started"
+   }
+  },
+  {
+   "id": "s09",
+   "at": "To officials",
+   "type": "image",
+   "motion": "push_in",
+   "ref": "s02",
+   "prompt": "the same king from the reference image standing in a crowded Cairo street market, smiling and handing out gold coins and gold nuggets from an open chest to delighted people, warm light"
+  },
+  {
+   "id": "s10",
+   "at": "to the poor",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a busy street in medieval Cairo full of happy people holding up gold coins, a scholar in a turban with a gold piece in his palm, an official in fine robes weighing gold on a balance scale, a poor man astonished by a gold nugget, arches and minarets behind"
+  },
+  {
+   "id": "s11",
+   "at": "So much gold flooded",
+   "type": "chart",
+   "bg": "s10",
+   "flood_at": "So much gold",
+   "crash_at": "value collapsed",
+   "years_at": "twelve years later"
+  },
+  {
+   "id": "s12",
+   "at": "One man's generosity",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a frustrated money changer in medieval Cairo sitting at a low table piled with gold coins, holding his head in his hands, a balance scale tipped over, merchants arguing behind him in a bazaar, dramatic light"
+  },
+  {
+   "id": "s13",
+   "at": "When Musa came home",
+   "type": "image",
+   "motion": "pan_right",
+   "ref": "s02",
+   "prompt": "the same king from the reference image riding a camel back across the desert at the head of his caravan, accompanied by scholars in robes carrying books and scrolls and an architect holding rolled building plans, sunset"
+  },
+  {
+   "id": "s14",
+   "at": "and helped turn Timbuktu",
+   "type": "image",
+   "motion": "tilt_up",
+   "prompt": "the great mud-brick Djinguereber mosque of Timbuktu with wooden beams projecting from its earthen walls and a tall pyramid-shaped tower, students and scholars in robes gathered in the sandy square, clear blue sky",
+   "overlay": {
+    "kind": "chip",
+    "text": "TIMBUKTU",
+    "at": "Timbuktu"
+   }
+  },
+  {
+   "id": "s15",
+   "at": "We remember him",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "close-up of a hand wearing gold rings holding a large glowing gold nugget, dark rich background, warm golden light, sparkles"
+  },
+  {
+   "id": "s16",
+   "at": "But his real legacy",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "an old scholar in a white turban reading an ancient manuscript by an oil lamp in a Timbuktu library, shelves and wooden chests full of leather-bound manuscripts, mud-brick walls, warm quiet light",
+   "overlay": {
+    "kind": "end",
+    "text": "MANSA MUSA",
+    "sub": "Mali · 1324",
+    "at": "libraries of Timbuktu"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+episodes/*/film/
+.hyperframes/
+__pycache__/
+.DS_Store
