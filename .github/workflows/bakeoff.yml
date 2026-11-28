@@ -31,7 +31,12 @@ jobs:
            "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaP100",
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
-          kaggle kernels push -p bakeoff/kernel
+          cur=$(kaggle kernels status "$SLUG" 2>&1 | tail -1 || true); echo "current: $cur"
+          kaggle kernels list --mine --page-size 5 || true
+          case "$cur" in
+            *QUEUED*|*RUNNING*) echo "A version is already queued/running on Kaggle - not pushing a duplicate." ;;
+            *) kaggle kernels push -p bakeoff/kernel ;;
+          esac
       - name: Wait for Kaggle run
         run: |
           SLUG="$KAGGLE_USERNAME/history-studio-bakeoff"
