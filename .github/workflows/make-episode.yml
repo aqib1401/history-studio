@@ -5,8 +5,6 @@ on:
       episode:
         description: "Episode folder (e.g. ep01)"
         default: "ep01"
-  push:
-    paths: ["episodes/*/storyboard.json", ".github/workflows/make-episode.yml"]
 concurrency: { group: make-episode, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:

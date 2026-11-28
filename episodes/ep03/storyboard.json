@@ -1,0 +1,244 @@
+{
+ "title": "Baybars: the slave who stopped the Mongols",
+ "voice_offset": 0.5,
+ "tail": 4.5,
+ "music": {
+  "track": "destiny.mp3",
+  "volume": 0.12
+ },
+ "cast": {
+  "baybars": "Baybars, a tall powerfully built Turkish Mamluk commander in his late thirties with fair skin, piercing pale blue eyes, a short reddish-brown beard and a stern face, wearing a pointed steel helmet wrapped in a white turban, golden lamellar armour over a crimson coat, and a curved sabre at his belt"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "at": 0,
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "the walled round city of Baghdad in 1258 burning at dusk, columns of black smoke rising over domes and minarets beside the Tigris river, Mongol horse archers in fur hats and lamellar armour on a ridge in the foreground watching",
+   "overlay": {
+    "kind": "year",
+    "text": "1258",
+    "sub": "BAGHDAD",
+    "at": "twelve fifty-eight"
+   }
+  },
+  {
+   "id": "s02",
+   "at": "Two years later",
+   "type": "route",
+   "map": "levant",
+   "camera": {
+    "focus": "syria",
+    "from": 1.9,
+    "to": 1.55
+   },
+   "route": {
+    "points": [
+     "mongolwest",
+     "baghdad",
+     "aleppo",
+     "damascus"
+    ],
+    "from": "Two years later",
+    "to": "nothing on Earth"
+   },
+   "area_labels": [
+    {
+     "pt": "mongolwest",
+     "label": "MONGOLS",
+     "size": 64,
+     "color": "#C8322B",
+     "opacity": 1,
+     "at": "Two years later"
+    }
+   ],
+   "markers": [
+    {
+     "pt": "baghdad",
+     "label": "BAGHDAD",
+     "at": "Two years later"
+    },
+    {
+     "pt": "aleppo",
+     "label": "ALEPPO",
+     "side": "left",
+     "at": "rode into Syria"
+    },
+    {
+     "pt": "damascus",
+     "label": "DAMASCUS",
+     "side": "left",
+     "at": "rode into Syria+0.5"
+    },
+    {
+     "pt": "cairo",
+     "label": "CAIRO",
+     "side": "left",
+     "at": "nothing on Earth"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "at": "But in Egypt",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "the stone citadel of Cairo on a hill at dusk, a lone armoured Mamluk warrior standing on the battlements looking east toward the desert, the city of minarets below, orange and purple sky"
+  },
+  {
+   "id": "s04",
+   "at": "His name was Baybars",
+   "type": "image",
+   "motion": "parallax_in",
+   "prompt": "three-quarter portrait of {baybars}, standing in a torch-lit stone hall with green banners behind him, confident and dangerous, medium shot",
+   "overlay": {
+    "kind": "name",
+    "text": "BAYBARS",
+    "sub": "Mamluk commander, c. 1223 - 1277",
+    "at": "Baybars"
+   }
+  },
+  {
+   "id": "s05",
+   "at": "He was born a Kipchak",
+   "type": "route",
+   "map": "levant",
+   "camera": {
+    "focus": "steppe",
+    "from": 2.4,
+    "to": 2.1
+   },
+   "area_labels": [
+    {
+     "pt": "blacksea",
+     "label": "BLACK SEA",
+     "size": 54,
+     "color": "#DCE8FA",
+     "opacity": 0.9,
+     "at": "north of the Black Sea"
+    }
+   ],
+   "markers": [
+    {
+     "pt": "steppe",
+     "label": "KIPCHAK STEPPE",
+     "at": "Kipchak Turk"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "at": "As a boy",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a crowded medieval slave market in a walled city square, a defiant young Turkish boy around fourteen with reddish hair and pale eyes standing among other captives on a wooden platform, merchants in turbans bargaining, sombre muted light"
+  },
+  {
+   "id": "s07",
+   "at": "He ended up in Egypt",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "young Mamluk recruits in red tunics training in the sandy courtyard of a Cairo fortress, practising mounted archery and sword drills under the eye of a stern instructor, stone arches and a minaret behind, bright morning light"
+  },
+  {
+   "id": "s08",
+   "at": "Baybars rose",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{baybars} on a black warhorse in front of long rows of Mamluk cavalry with yellow banners, the soldiers raising their sabres to him, dust and sunlight"
+  },
+  {
+   "id": "s09",
+   "at": "In September twelve sixty",
+   "type": "route",
+   "map": "levant",
+   "camera": {
+    "focus": "ainjalut",
+    "from": 3.2,
+    "to": 2.8
+   },
+   "route": {
+    "points": [
+     "damascus",
+     "ainjalut"
+    ],
+    "from": "In September",
+    "to": "the Spring of Goliath"
+   },
+   "markers": [
+    {
+     "pt": "ainjalut",
+     "label": "AIN JALUT, 1260",
+     "side": "left",
+     "at": "Ain Jalut"
+    },
+    {
+     "pt": "damascus",
+     "label": "MONGOLS",
+     "at": "In September"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "at": "the Mamluks met the Mongols",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "two medieval armies facing each other across a green valley beside a spring at the foot of rocky hills, Mamluk cavalry with yellow banners on the left, Mongol horse archers with dark banners on the right, tense calm before battle, wide shot"
+  },
+  {
+   "id": "s11",
+   "at": "Baybars led the vanguard",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "{baybars} galloping at the head of a small vanguard of Mamluk horsemen, looking back over his shoulder as a huge Mongol cavalry charge chases them toward rocky hills, dust clouds, dynamic action"
+  },
+  {
+   "id": "s12",
+   "at": "where the main army was waiting",
+   "type": "image",
+   "motion": "tilt_up",
+   "prompt": "thousands of hidden Mamluk soldiers rising from behind a rocky ridge with yellow banners and drawn bows, ambush, dramatic low angle, afternoon sun"
+  },
+  {
+   "id": "s13",
+   "at": "The Mongol army broke",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "Mongol horsemen fleeing in chaos across a valley, dropped banners and broken lances, dust everywhere, Mamluk cavalry pursuing in the distance, no blood"
+  },
+  {
+   "id": "s14",
+   "at": "Weeks later",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "interior of a sultan's silk campaign tent at night lit by a single oil lamp, an empty cushioned throne, a fallen golden goblet on the carpet, long shadows of armed men at the tent entrance, ominous"
+  },
+  {
+   "id": "s15",
+   "at": "The boy who had been sold",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "{baybars} seated on a high throne in the great hall of the Cairo citadel, wearing royal robes over his armour, rows of emirs bowing before him, tall arched windows with light streaming in",
+   "overlay": {
+    "kind": "chip",
+    "text": "SULTAN OF EGYPT AND SYRIA",
+    "at": "now ruled"
+   }
+  },
+  {
+   "id": "s16",
+   "at": "For seventeen years",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "{baybars} on horseback on a hilltop at sunset watching his army march east across a desert plain toward distant mountains, long shadows, banners fluttering, epic and quiet",
+   "overlay": {
+    "kind": "end",
+    "text": "BAYBARS",
+    "sub": "Sultan of Egypt · 1260 - 1277",
+    "at": "never let them"
+   }
+  }
+ ]
+}

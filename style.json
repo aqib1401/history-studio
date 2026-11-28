@@ -2,10 +2,11 @@
   "model": "@cf/black-forest-labs/flux-2-klein-4b",
   "width": 1344,
   "height": 768,
-  "prefix": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition.",
-  "suffix": "No text, no letters, no captions, no watermark, no signature, no border.",
+  "prefix": "Hand-drawn 2D cartoon illustration for an animated history documentary. Clean confident black ink outlines of varying thickness, flat cel-shaded colours with one soft shadow tone, muted warm palette of sand, ochre, terracotta, olive, teal, deep red and dusty blue, soft painted gradient sky with simple outlined clouds. Simple stylised people with round heads, small dot eyes and clear readable expressions, historically accurate clothing, armour and architecture for the period. One clear focal subject, uncluttered composition with generous negative space, cinematic wide framing with distinct foreground, midground and background layers.",
+  "suffix": "No text, no letters, no captions, no watermark, no signature, no border, not photorealistic, not 3D.",
   "style_ref_note": "Image 0 is the style reference: match its art style, line work, shading and colour palette exactly.",
   "char_ref_note": "The reference image shows the main character: keep the exact same face, beard, skin tone, turban and clothing.",
   "use_style_ref": false,
-  "style_ref_note_doc": "Off by default: a scene used as style reference also copies its buildings and composition. The shared prefix keeps the look consistent."
+  "style_ref_note_doc": "Off by default: a scene used as style reference also copies its buildings and composition. The shared prefix keeps the look consistent.",
+  "image_model": "Tongyi-MAI/Z-Image-Turbo (Modal)"
 }

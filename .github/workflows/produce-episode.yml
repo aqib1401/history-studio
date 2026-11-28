@@ -1,0 +1,54 @@
+name: Produce episode (Modal)
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Episode folder (e.g. ep03)", default: "ep03" }
+      voice: { description: "Narrator in assets/voices", default: "design_fireside_sage" }
+concurrency: { group: produce-${{ github.event.inputs.episode }}, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      EP: episodes/${{ github.event.inputs.episode }}
+      VOICE: ${{ github.event.inputs.voice }}
+      DO_NOT_TRACK: "1"
+      HYPERFRAMES_SKIP_SKILLS: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q modal numpy soundfile pillow "rembg[cpu]"
+          npm i -g hyperframes@0.9.103 > /dev/null
+      - name: Images + narration on Modal GPU
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: modal run tools/modal_studio.py --ep "$EP" --voice "$VOICE"
+      - name: Cut out subjects for parallax shots
+        run: python3 tools/cutout.py "$EP"
+      - name: Commit assets
+        run: |
+          git config user.name "History Studio Bot" && git config user.email "bot@history-studio.local"
+          git add "$EP" && git commit -q -m "$EP: images + narration [skip ci]" || true
+          git pull --rebase -q && git push -q || true
+      - name: Render
+        run: |
+          python3 tools/build_film.py "$EP"
+          mkdir -p "$EP/out"
+          cd "$EP/film" && hyperframes render -q delivery -o "../out/$(basename $EP).mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: "${{ env.EP }}/out/*.mp4", retention-days: 14 }
+      - name: Commit compressed preview
+        run: |
+          f="$EP/out/$(basename $EP).mp4"
+          ffmpeg -v error -y -i "$f" -c:v libx264 -preset veryfast -crf 24 -c:a aac -b:a 160k "${f%.mp4}_preview.mp4"
+          git add "${f%.mp4}_preview.mp4" && git commit -q -m "$EP: preview render [skip ci]"
+          git pull --rebase -q && git push -q

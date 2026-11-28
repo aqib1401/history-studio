@@ -28,8 +28,7 @@
    "at": "His name was",
    "type": "image",
    "motion": "parallax_in",
-   "ref_role": "master",
-   "prompt": "portrait of {musa} sitting on a carved wooden throne under a gold and green canopy, calm and confident expression, three-quarter view, medium shot, a royal court with pillars behind him",
+   "prompt": "three-quarter portrait of {musa} sitting on a carved wooden throne under a gold and green canopy, calm and confident expression, three-quarter view, medium shot, a royal court with pillars behind him",
    "overlay": {
     "kind": "name",
     "text": "MANSA MUSA",
@@ -42,8 +41,7 @@
    "at": "the richest man",
    "type": "image",
    "motion": "push_in_fast",
-   "ref": "s02",
-   "prompt": "the same king from the reference image holding up a large shining gold nugget in one hand and a golden sceptre in the other, gold coins and gold dust piled around his throne, warm glowing light, low angle"
+   "prompt": "{musa} holding up a large shining gold nugget in one hand and a golden sceptre in the other, gold coins and gold dust piled around his throne, warm glowing light, low angle"
   },
   {
    "id": "s04",
@@ -159,8 +157,7 @@
    "at": "To officials",
    "type": "image",
    "motion": "push_in",
-   "ref": "s02",
-   "prompt": "the same king from the reference image standing in a crowded Cairo street market, smiling and handing out gold coins and gold nuggets from an open chest to delighted people, warm light"
+   "prompt": "{musa} standing in a crowded Cairo street market, smiling and handing out gold coins and gold nuggets from an open chest to delighted people, warm light"
   },
   {
    "id": "s10",
@@ -190,8 +187,7 @@
    "at": "When Musa came home",
    "type": "image",
    "motion": "pan_right",
-   "ref": "s02",
-   "prompt": "the same king from the reference image riding a camel across open desert dunes at the head of his caravan, scholars in robes on camels behind him carrying books and scrolls, an architect holding rolled building plans, sunset, no buildings"
+   "prompt": "{musa} riding a camel across open desert dunes at the head of his caravan, scholars in robes on camels behind him carrying books and scrolls, an architect holding rolled building plans, sunset, no buildings"
   },
   {
    "id": "s14",
