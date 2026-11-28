@@ -2,6 +2,17 @@
  "indextts2": {
   "ok": false,
   "files": [],
-  "secs": 271
+  "secs": 715
+ },
+ "voicedesign": {
+  "ok": true,
+  "files": [
+   "voices/design_american_storyteller.wav",
+   "voices/design_british_elder.wav",
+   "voices/design_female_historian.wav",
+   "voices/design_fireside_sage.wav",
+   "voices/design_young_suspense.wav"
+  ],
+  "secs": 946
  }
 }

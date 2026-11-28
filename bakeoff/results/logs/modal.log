@@ -1,80 +1,64 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/aqib1401/main/ap-UCt94M9HeaW9IQw8wVoaBT
+https://modal.com/apps/aqib1401/main/ap-vqB2cAZeySMyGhttA6Xucv
 ✓ Created objects.
 ├── ✓ Uploaded 
 │   /home/runner/work/history-studio/history-studio/bakeoff/modal_bakeoff.py
-├── ✓ Created Function zimage.
 ├── ✓ Created Function qwen3.
+├── ✓ Created Function zimage.
 ├── ✓ Created Function higgs.
 ├── ✓ Created Function moss.
+├── ✓ Created Function voicedesign.
 └── ✓ Created Function indextts2.
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+cuda: True
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
 indextts2 container up
-/usr/local/lib/python3.11/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
-  warnings.warn(
-[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
-
-[1AFetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Still waiting to acquire lock on /__modal/volumes/vo-bRmjWaVNYkPNWzYzqFB3Oq/indextts2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
-Still waiting to acquire lock on /__modal/volumes/vo-bRmjWaVNYkPNWzYzqFB3Oq/indextts2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
-
-[1AFetching 22 files:   5%|▍         | 1/22 [00:00<00:03,  5.67it/s]
-[1AFetching 22 files:  27%|██▋       | 6/22 [00:00<00:00, 16.90it/s]
-[1AFetching 22 files:  45%|████▌     | 10/22 [00:00<00:00, 22.12it/s]
-[1AFetching 22 files:  59%|█████▉    | 13/22 [00:00<00:00, 21.92it/s]
-[1AFetching 22 files:  73%|███████▎  | 16/22 [00:01<00:00, 11.00it/s]
-[1AFetching 22 files:  82%|████████▏ | 18/22 [00:02<00:01,  3.95it/s]
-[1AFetching 22 files:  91%|█████████ | 20/22 [00:18<00:04,  2.16s/it]
-[1AFetching 22 files:  95%|█████████▌| 21/22 [00:26<00:03,  3.15s/it]
-[1AFetching 22 files: 100%|██████████| 22/22 [00:32<00:00,  3.57s/it]
-[1AFetching 22 files: 100%|██████████| 22/22 [00:32<00:00,  1.46s/it]
-[32m✓ Downloaded[0m
-  path: /__modal/volumes/vo-bRmjWaVNYkPNWzYzqFB3Oq/indextts2
 indextts2: starting
->> Downloading w2v-bert-2.0 to /models/indextts2/hf_cache/w2v-bert-2.0...
-Traceback (most recent call last):
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 402, in http_get
-    import hf_transfer  # type: ignore[no-redef]
-    ^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'hf_transfer'
-
-During handling of the above exception, another exception occurred:
-
+design_british_elder 68s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+GPT2InferenceModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+>> Downloading MaskGCT semantic codec to /models/indextts2/hf_cache/semantic_codec_model.safetensors...
+>> Downloading CAMPPlus to /models/indextts2/hf_cache/campplus_cn_common.bin...
+>> Downloading BigVGAN to /models/indextts2/hf_cache/bigvgan...
+>> All auxiliary models ready.
+>> GPT weights restored from: /models/indextts2/gpt.pth
 Traceback (most recent call last):
   File "/opt/index-tts/run_bakeoff.py", line 3, in <module>
     tts = IndexTTS2(cfg_path="/models/indextts2/config.yaml", model_dir="/models/indextts2", use_fp16=True, use_cuda_kernel=False, use_deepspeed=False)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/indextts/infer_v2.py", line 61, in __init__
-    aux_paths = ensure_models_available(model_dir)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/indextts/utils/model_download.py", line 183, in ensure_models_available
-    snapshot_download("facebook/w2v-bert-2.0", local_dir=w2v_dir)
-  File "/opt/index-tts/indextts/utils/model_download.py", line 247, in snapshot_download
-    return _hf_snapshot(
-           ^^^^^^^^^^^^^
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 330, in snapshot_download
-    _inner_hf_hub_download(file)
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
-    return hf_hub_download(
-           ^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
-    return fn(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 990, in hf_hub_download
-    return _hf_hub_download_to_local_dir(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1300, in _hf_hub_download_to_local_dir
-    _download_to_tmp_and_move(
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1738, in _download_to_tmp_and_move
-    http_get(
-  File "/opt/index-tts/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 404, in http_get
-    raise ValueError(
-ValueError: Fast download using 'hf_transfer' is enabled (HF_HUB_ENABLE_HF_TRANSFER=1) but 'hf_transfer' package is not available in your environment. Try `pip install hf_transfer`.
-STATUS indextts2 {'ok': False, 'files': [], 'secs': 271}
-Stopping app - local entrypoint completed.
+  File "/opt/index-tts/indextts/infer_v2.py", line 130, in __init__
+    self.extract_features = SeamlessM4TFeatureExtractor.from_pretrained(w2v_bert_dir, local_files_only=True)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/index-tts/.venv/lib/python3.11/site-packages/transformers/feature_extraction_utils.py", line 384, in from_pretrained
+    feature_extractor_dict, kwargs = cls.get_feature_extractor_dict(pretrained_model_name_or_path, **kwargs)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/index-tts/.venv/lib/python3.11/site-packages/transformers/feature_extraction_utils.py", line 510, in get_feature_extractor_dict
+    resolved_feature_extractor_file = cached_file(
+                                      ^^^^^^^^^^^^
+  File "/opt/index-tts/.venv/lib/python3.11/site-packages/transformers/utils/hub.py", line 312, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/index-tts/.venv/lib/python3.11/site-packages/transformers/utils/hub.py", line 427, in cached_files
+    raise OSError(
+OSError: /models/indextts2/hf_cache/w2v-bert-2.0 does not appear to have a file named preprocessor_config.json. Checkout 'https://huggingface.co//models/indextts2/hf_cache/w2v-bert-2.0/tree/main' for available files.
 indextts2 exit 1
-[modal-client] 2026-11-28T23:01:17+0000 Timed out waiting for final app logs.
+STATUS indextts2 {'ok': False, 'files': [], 'secs': 715}
+design_american_storyteller 67s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+design_fireside_sage 72s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+design_female_historian 73s
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+design_young_suspense 63s
+STATUS voicedesign {'ok': True, 'files': ['voices/design_american_storyteller.wav', 'voices/design_british_elder.wav', 'voices/design_female_historian.wav', 'voices/design_fireside_sage.wav', 'voices/design_young_suspense.wav'], 'secs': 946}
+Stopping app - local entrypoint completed.
+[modal-client] 2026-11-28T23:19:58+0000 Timed out waiting for final app logs.
 ✓ App completed. View run at 
-https://modal.com/apps/aqib1401/main/ap-UCt94M9HeaW9IQw8wVoaBT
+https://modal.com/apps/aqib1401/main/ap-vqB2cAZeySMyGhttA6Xucv
