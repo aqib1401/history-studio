@@ -1,8 +1,6 @@
-name: Bake-off (Kaggle GPU)
+name: Bake-off (Kaggle GPU, retired)
 on:
   workflow_dispatch:
-  push:
-    paths: ["bakeoff/kernel/**", ".github/workflows/bakeoff.yml"]
 concurrency: { group: bakeoff, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:

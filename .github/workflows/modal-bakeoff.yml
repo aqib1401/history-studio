@@ -1,0 +1,39 @@
+name: Bake-off (Modal GPU)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma list to run a subset (zimage,qwen3,higgs,moss,indextts2); empty = all"
+        default: ""
+  push:
+    paths: ["bakeoff/modal_bakeoff.py", ".github/workflows/modal-bakeoff.yml"]
+concurrency: { group: modal-bakeoff, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          pip install -q modal pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Run all models on Modal (parallel L4 GPUs)
+        run: modal run bakeoff/modal_bakeoff.py --only "${{ github.event.inputs.only || '' }}" 2>&1 | tee modal.log
+      - name: Build comparison files
+        if: always()
+        run: |
+          mkdir -p kout/logs && cp modal.log kout/logs/modal.log || true
+          python3 bakeoff/collect.py kout bakeoff/results
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "History Studio Bot" && git config user.email "bot@history-studio.local"
+          git add bakeoff/results && git commit -m "bake-off results (Modal)" || echo "nothing new"
+          git pull --rebase -q && git push -q
