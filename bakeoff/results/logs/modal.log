@@ -1,41 +1,8 @@
-✓ Initialized. View run at 
-https://modal.com/apps/aqib1401/main/ap-5u05wUL7UDXpmxJjzMhSOJ
-✓ Created objects.
-├── ✓ Uploaded 
-│   /home/runner/work/history-studio/history-studio/bakeoff/modal_bakeoff.py
-├── ✓ Created Function qwen3.
-├── ✓ Created Function zimage.
-├── ✓ Created Function indextts2.
-├── ✓ Created Function higgs.
-└── ✓ Created Function moss.
-
-################################################################################
-#             Something with the Modal installation seems broken.              #
-#           Please email support@modal.com and we will try to help!            #
-################################################################################
-
-Traceback (most recent call last):
-  File "<frozen runpy>", line 189, in _run_module_as_main
-  File "<frozen runpy>", line 112, in _get_module_details
-  File "/pkg/modal/__init__.py", line 13, in <module>
-    from . import billing, experimental, types
-  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
-    from .._functions import _Function
-  File "/pkg/modal/_functions.py", line 25, in <module>
-    from ._function_variants import _FunctionOptions, _make_function_variant
-  File "/pkg/modal/_function_variants.py", line 21, in <module>
-    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
-  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
-    from ..volume import _Volume
-  File "/pkg/modal/volume.py", line 486, in <module>
-    class _Volume(_Object, type_prefixes=("vo",)):
-  File "/pkg/modal/volume.py", line 697, in _Volume
-    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
-                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^
   File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
     raise AttributeError('Enum {} has no value defined for name {!r}'.format(
 AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
-Function fu-nf50C73oMrlVO4ULqs7wOu failed during startup.
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
 Runner failed with exit code: 1
 
 ################################################################################
@@ -64,7 +31,7 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
     raise AttributeError('Enum {} has no value defined for name {!r}'.format(
 AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
-Function fu-nf50C73oMrlVO4ULqs7wOu failed during startup.
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
 Runner failed with exit code: 1
 
 ################################################################################
@@ -93,7 +60,7 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
     raise AttributeError('Enum {} has no value defined for name {!r}'.format(
 AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
-Function fu-nf50C73oMrlVO4ULqs7wOu failed during startup.
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
 Runner failed with exit code: 1
 
 ################################################################################
@@ -122,9 +89,242 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
     raise AttributeError('Enum {} has no value defined for name {!r}'.format(
 AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
-Function fu-nf50C73oMrlVO4ULqs7wOu failed during startup.
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function modal_bakeoff.higgs is crash-looping: containers are repeatedly failing to start.
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
+Runner failed with exit code: 1
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-SHV10lnoOjLjkYZVtXU0xW failed during startup.
 Runner failed with exit code: 1
 STATUS higgs {'ok': False, 'error': 'TimeoutError()', 'secs': 3300}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/aqib1401/main/ap-5u05wUL7UDXpmxJjzMhSOJ
+https://modal.com/apps/aqib1401/main/ap-mrmp8ry7Kl7YrUKjEG4ABF
