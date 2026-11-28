@@ -1,7 +1,7 @@
 {
  "higgs": {
   "ok": false,
-  "error": "TimeoutError()",
-  "secs": 3300
+  "error": "AssertionError('Padding_idx must be within num_embeddings')",
+  "secs": 642
  }
 }
