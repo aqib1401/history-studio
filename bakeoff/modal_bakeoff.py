@@ -24,7 +24,7 @@ zimage_img = base.pip_install("torch==2.7.1", "git+https://github.com/huggingfac
 qwen_img = base.pip_install("torch==2.7.1", "torchaudio==2.7.1", "qwen-tts", "soundfile", "numpy")
 higgs_img = base.run_commands(
     "GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/boson-ai/higgs-audio /opt/higgs",
-    "cd /opt/higgs && pip install torch==2.7.1 torchaudio==2.7.1 && pip install -r requirements.txt && pip install -e .")
+    "cd /opt/higgs && pip install -r requirements.txt && pip install -e . && pip install soundfile")
 moss_img = base.run_commands(
     "GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/OpenMOSS/MOSS-TTS /opt/moss",
     'cd /opt/moss && pip install --extra-index-url https://download.pytorch.org/whl/cu128 -e ".[torch-runtime]"')
@@ -73,19 +73,45 @@ def qwen3(text: str, refs: dict) -> dict:
     return out
 
 @app.function(image=higgs_img, gpu=GPU, volumes={CACHE: vol}, timeout=TIMEOUT)
-def higgs(text: str) -> dict:
-    open("/tmp/script.txt", "w").write(text)
-    out = {}
-    for tag, ref in (("higgs_en_man", "en_man"), ("higgs_british_profile", "profile:male_en_british")):
-        r = subprocess.run(["python", "examples/generation.py", "--transcript", "/tmp/script.txt", "--ref_audio", ref,
-                            "--temperature", "0.3", "--chunk_method", "word", "--chunk_max_word_num", "60",
-                            "--generation_chunk_buffer_size", "2", "--seed", "7", "--out_path", f"/tmp/{tag}.wav"],
-                           cwd="/opt/higgs", capture_output=True, text=True)
-        print(tag, r.returncode, r.stdout[-1500:], r.stderr[-3000:], flush=True)
-        if os.path.exists(f"/tmp/{tag}.wav"):
-            out[f"voices/{tag}.wav"] = open(f"/tmp/{tag}.wav", "rb").read()
+def higgs(text: str, refs: dict) -> dict:
+    """In-process Higgs Audio V2 voice clone, paragraph by paragraph, with live timing logs."""
+    import base64, io, re
+    import numpy as np, soundfile as sf, torch
+    from boson_multimodal.serve.serve_engine import HiggsAudioServeEngine
+    from boson_multimodal.data_types import ChatMLSample, Message, AudioContent
+    print("cuda:", torch.cuda.is_available(), torch.__version__, torch.cuda.get_device_name(0) if torch.cuda.is_available() else "-", flush=True)
+    t0 = time.time()
+    eng = HiggsAudioServeEngine("bosonai/higgs-audio-v2-generation-3B-base", "bosonai/higgs-audio-v2-tokenizer", device="cuda")
     vol.commit()
-    return out
+    print(f"engine ready in {time.time()-t0:.0f}s", flush=True)
+    ref_b64 = base64.b64encode(refs["en_man"]["wav"]).decode()
+    system = "Generate audio following instruction.\n\n<|scene_desc_start|>\nAudio is recorded from a quiet room. A calm, warm documentary narrator.\n<|scene_desc_end|>"
+    sents = re.split(r"(?<=[.!?])\s+", text)
+    chunks, cur = [], ""
+    for s_ in sents:                                     # ~45-word chunks on sentence boundaries
+        if len((cur + " " + s_).split()) > 45 and cur:
+            chunks.append(cur.strip()); cur = s_
+        else:
+            cur += " " + s_
+    chunks.append(cur.strip())
+    pieces, sr = [], 24000
+    for i, ch in enumerate(chunks):
+        if time.time() - t0 > 25 * 60:
+            print("time budget hit, stopping early", flush=True); break
+        t1 = time.time()
+        msgs = [Message(role="system", content=system),
+                Message(role="user", content=refs["en_man"]["txt"]),
+                Message(role="assistant", content=AudioContent(raw_audio=ref_b64, audio_url="placeholder")),
+                Message(role="user", content=ch)]
+        o = eng.generate(chat_ml_sample=ChatMLSample(messages=msgs), max_new_tokens=2048, temperature=0.3,
+                         top_p=0.95, top_k=50, stop_strings=["<|end_of_text|>", "<|eot_id|>"])
+        sr = o.sampling_rate
+        pieces += [np.asarray(o.audio, dtype=np.float32), np.zeros(int(sr * 0.3), dtype=np.float32)]
+        print(f"chunk {i+1}/{len(chunks)}: {len(o.audio)/sr:.1f}s audio in {time.time()-t1:.1f}s", flush=True)
+    if not pieces:
+        return {}
+    b = io.BytesIO(); sf.write(b, np.concatenate(pieces), sr, format="WAV")
+    return {"voices/higgs_en_man.wav": b.getvalue()}
 
 @app.function(image=moss_img, gpu=GPU, volumes={CACHE: vol}, timeout=TIMEOUT)
 def moss(text: str, refs: dict) -> dict:
@@ -138,7 +164,7 @@ def main(only: str = "zimage,higgs"):   # chosen: Z-Image Turbo + Higgs Audio V2
     refs = {"liam": {"wav": (here / "ref_liam.wav").read_bytes(), "txt": (here / "ref_liam.txt").read_text().strip()},
             "en_man": {"wav": (here / "ref_en_man.wav").read_bytes(), "txt": (here / "ref_en_man.txt").read_text().strip()}}
     jobs = {"zimage": lambda: zimage.spawn(shots), "qwen3": lambda: qwen3.spawn(text, refs),
-            "higgs": lambda: higgs.spawn(text), "moss": lambda: moss.spawn(text, refs),
+            "higgs": lambda: higgs.spawn(text, refs), "moss": lambda: moss.spawn(text, refs),
             "indextts2": lambda: indextts2.spawn(text, refs)}
     if only:
         jobs = {k: v for k, v in jobs.items() if k in only.split(",")}
