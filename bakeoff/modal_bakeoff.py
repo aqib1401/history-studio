@@ -131,7 +131,7 @@ tts.infer(spk_audio_prompt="{ref}", text=open("/tmp/script.txt").read().strip(),
 
 # ---------------------------------------------------------------- driver
 @app.local_entrypoint()
-def main(only: str = ""):
+def main(only: str = "zimage,higgs"):   # chosen: Z-Image Turbo + Higgs Audio V2
     here = Path(__file__).parent
     text = (here / "script.txt").read_text().strip()
     shots = json.loads((here / "prompts.json").read_text())

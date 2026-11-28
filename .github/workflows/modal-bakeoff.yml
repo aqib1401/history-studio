@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Comma list to run a subset (zimage,qwen3,higgs,moss,indextts2); empty = all"
-        default: ""
+        description: "Comma list of models (zimage,higgs,qwen3,moss,indextts2)"
+        default: "zimage,higgs"
   push:
     paths: ["bakeoff/modal_bakeoff.py", ".github/workflows/modal-bakeoff.yml"]
 concurrency: { group: modal-bakeoff, cancel-in-progress: false }
@@ -25,7 +25,7 @@ jobs:
           pip install -q modal pillow
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Run all models on Modal (parallel L4 GPUs)
-        run: modal run bakeoff/modal_bakeoff.py --only "${{ github.event.inputs.only || '' }}" 2>&1 | tee modal.log
+        run: modal run bakeoff/modal_bakeoff.py --only "${{ github.event.inputs.only || 'zimage,higgs' }}" 2>&1 | tee modal.log
       - name: Build comparison files
         if: always()
         run: |
