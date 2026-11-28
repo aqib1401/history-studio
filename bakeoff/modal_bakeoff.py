@@ -140,9 +140,10 @@ def moss(text: str, refs: dict) -> dict:
 
 @app.function(image=index_img, gpu=GPU, volumes={CACHE: vol}, timeout=TIMEOUT)
 def indextts2(text: str, refs: dict) -> dict:
+    print("indextts2 container up", flush=True)
     ck = f"{CACHE}/indextts2"
     if not os.path.exists(f"{ck}/config.yaml"):
-        subprocess.run(["huggingface-cli", "download", "IndexTeam/IndexTTS-2", "--local-dir", ck], check=True)
+        subprocess.run(["hf", "download", "IndexTeam/IndexTTS-2", "--local-dir", ck], check=True)
         vol.commit()
     ref = _write_tmp("en_man.wav", refs["en_man"]["wav"])
     open("/tmp/script.txt", "w").write(text)
@@ -151,8 +152,9 @@ from indextts.infer_v2 import IndexTTS2
 tts = IndexTTS2(cfg_path="{ck}/config.yaml", model_dir="{ck}", use_fp16=True, use_cuda_kernel=False, use_deepspeed=False)
 tts.infer(spk_audio_prompt="{ref}", text=open("/tmp/script.txt").read().strip(), output_path="/tmp/indextts2.wav", verbose=True)
 """)
-    r = subprocess.run("PYTHONPATH=. uv run python run_bakeoff.py", shell=True, cwd="/opt/index-tts", capture_output=True, text=True)
-    print(r.returncode, r.stdout[-2000:], r.stderr[-3000:], flush=True)
+    print("indextts2: starting", flush=True)
+    r = subprocess.run("PYTHONPATH=. uv run python run_bakeoff.py", shell=True, cwd="/opt/index-tts")
+    print("indextts2 exit", r.returncode, flush=True)
     return {"voices/indextts2_en_man.wav": open("/tmp/indextts2.wav", "rb").read()} if os.path.exists("/tmp/indextts2.wav") else {}
 
 # ---------------------------------------------------------------- driver
