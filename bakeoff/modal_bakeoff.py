@@ -24,7 +24,7 @@ zimage_img = base.pip_install("torch==2.7.1", "git+https://github.com/huggingfac
 qwen_img = base.pip_install("torch==2.7.1", "torchaudio==2.7.1", "qwen-tts", "soundfile", "numpy")
 higgs_img = base.run_commands(
     "GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/boson-ai/higgs-audio /opt/higgs",
-    "cd /opt/higgs && pip install -r requirements.txt && pip install -e . && pip install soundfile")
+    "cd /opt/higgs && pip install -r requirements.txt && pip install -e . && pip install soundfile && pip install -U "protobuf>=5,<8"")
 moss_img = base.run_commands(
     "GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/OpenMOSS/MOSS-TTS /opt/moss",
     'cd /opt/moss && pip install --extra-index-url https://download.pytorch.org/whl/cu128 -e ".[torch-runtime]"')
