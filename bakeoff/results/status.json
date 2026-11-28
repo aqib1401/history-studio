@@ -1,7 +1,7 @@
 {
- "higgs": {
+ "indextts2": {
   "ok": false,
-  "error": "AssertionError('Padding_idx must be within num_embeddings')",
-  "secs": 642
+  "files": [],
+  "secs": 271
  }
 }
