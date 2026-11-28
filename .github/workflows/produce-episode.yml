@@ -4,7 +4,9 @@ on:
     inputs:
       episode: { description: "Episode folder (e.g. ep03)", default: "ep03" }
       voice: { description: "Narrator in assets/voices", default: "design_fireside_sage" }
-concurrency: { group: produce-${{ github.event.inputs.episode }}, cancel-in-progress: false }
+concurrency:
+  group: produce-${{ github.event.inputs.episode }}
+  cancel-in-progress: false
 permissions: { contents: write }
 jobs:
   produce:
