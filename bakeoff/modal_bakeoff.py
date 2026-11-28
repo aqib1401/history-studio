@@ -153,9 +153,36 @@ tts = IndexTTS2(cfg_path="{ck}/config.yaml", model_dir="{ck}", use_fp16=True, us
 tts.infer(spk_audio_prompt="{ref}", text=open("/tmp/script.txt").read().strip(), output_path="/tmp/indextts2.wav", verbose=True)
 """)
     print("indextts2: starting", flush=True)
-    r = subprocess.run("PYTHONPATH=. uv run python run_bakeoff.py", shell=True, cwd="/opt/index-tts")
+    r = subprocess.run("HF_HUB_ENABLE_HF_TRANSFER=0 PYTHONPATH=. uv run python run_bakeoff.py", shell=True, cwd="/opt/index-tts")
     print("indextts2 exit", r.returncode, flush=True)
     return {"voices/indextts2_en_man.wav": open("/tmp/indextts2.wav", "rb").read()} if os.path.exists("/tmp/indextts2.wav") else {}
+
+
+DESIGNS = {
+    "design_british_elder": "A deep, warm, older British man in his sixties narrating a history documentary. Calm, authoritative and measured, with a rich low baritone, slow deliberate pace, and natural dramatic pauses before key facts.",
+    "design_american_storyteller": "A rich, smooth American male baritone in his forties telling a true story on a late-night history podcast. Intimate, unhurried and captivating, slightly hushed, as if sharing a secret with the listener.",
+    "design_fireside_sage": "A gravelly, wise older man with a gentle Middle Eastern accent, telling an ancient legend by firelight. Slow, warm and mysterious, with long thoughtful pauses and quiet intensity.",
+    "design_female_historian": "A warm, articulate British woman in her thirties, a historian who loves her subject. Clear diction, curious and engaging tone, gentle pace, a hint of wonder in her voice.",
+    "design_young_suspense": "A grounded young American man in his late twenties narrating a YouTube story video. Conversational but suspenseful, energetic without shouting, building tension sentence by sentence, natural pauses.",
+}
+
+@app.function(image=qwen_img, gpu=GPU, volumes={CACHE: vol}, timeout=TIMEOUT)
+def voicedesign(text: str) -> dict:
+    """Qwen3-TTS VoiceDesign (Apache 2.0): invent a narrator from a written description."""
+    import io, numpy as np, soundfile as sf, torch
+    from qwen_tts import Qwen3TTSModel
+    print("cuda:", torch.cuda.is_available(), flush=True)
+    m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", device_map="cuda:0", dtype=torch.bfloat16)
+    vol.commit()
+    out = {}
+    for tag, desc in DESIGNS.items():
+        t0 = time.time()
+        w, sr = m.generate_voice_design(text=text, language="English", instruct=desc, max_new_tokens=4096)
+        w = w[0] if isinstance(w, (list, tuple)) else w
+        b = io.BytesIO(); sf.write(b, np.asarray(w, dtype=np.float32).squeeze(), sr, format="WAV")
+        out[f"voices/{tag}.wav"] = b.getvalue()
+        print(tag, f"{time.time()-t0:.0f}s", flush=True)
+    return out
 
 # ---------------------------------------------------------------- driver
 @app.local_entrypoint()
@@ -167,7 +194,8 @@ def main(only: str = "zimage,higgs"):   # chosen: Z-Image Turbo + Higgs Audio V2
             "en_man": {"wav": (here / "ref_en_man.wav").read_bytes(), "txt": (here / "ref_en_man.txt").read_text().strip()}}
     jobs = {"zimage": lambda: zimage.spawn(shots), "qwen3": lambda: qwen3.spawn(text, refs),
             "higgs": lambda: higgs.spawn(text, refs), "moss": lambda: moss.spawn(text, refs),
-            "indextts2": lambda: indextts2.spawn(text, refs)}
+            "indextts2": lambda: indextts2.spawn((here / "excerpt.txt").read_text().strip(), refs),
+            "voicedesign": lambda: voicedesign.spawn((here / "excerpt.txt").read_text().strip())}
     if only:
         jobs = {k: v for k, v in jobs.items() if k in only.split(",")}
     calls = {k: (f(), time.time()) for k, f in jobs.items()}
