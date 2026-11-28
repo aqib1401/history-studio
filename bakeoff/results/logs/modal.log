@@ -1,0 +1,186 @@
+rs.31.self_attn.q_proj.weight]
+[1ALoading weights:  89%|████████▉ | 392/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.31.self_attn.q_proj.weight]
+[1ALoading weights:  90%|████████▉ | 393/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.31.self_attn.v_proj.weight]
+[1ALoading weights:  90%|████████▉ | 393/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.31.self_attn.v_proj.weight]
+[1ALoading weights:  90%|████████▉ | 394/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.input_layernorm.weight] 
+[1ALoading weights:  90%|████████▉ | 394/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.input_layernorm.weight]
+[1ALoading weights:  90%|█████████ | 395/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.down_proj.weight]  
+[1ALoading weights:  90%|█████████ | 395/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.down_proj.weight]
+[1ALoading weights:  90%|█████████ | 396/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.gate_proj.weight]
+[1ALoading weights:  90%|█████████ | 396/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.gate_proj.weight]
+[1ALoading weights:  91%|█████████ | 397/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.up_proj.weight]  
+[1ALoading weights:  91%|█████████ | 397/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.mlp.up_proj.weight]
+[1ALoading weights:  91%|█████████ | 398/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.post_attention_layernorm.weight]
+[1ALoading weights:  91%|█████████ | 398/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.post_attention_layernorm.weight]
+[1ALoading weights:  91%|█████████ | 399/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.k_norm.weight]        
+[1ALoading weights:  91%|█████████ | 399/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.k_norm.weight]
+[1ALoading weights:  91%|█████████▏| 400/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.k_proj.weight]
+[1ALoading weights:  91%|█████████▏| 400/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.k_proj.weight]
+[1ALoading weights:  92%|█████████▏| 401/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.o_proj.weight]
+[1ALoading weights:  92%|█████████▏| 401/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.o_proj.weight]
+[1ALoading weights:  92%|█████████▏| 402/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.q_norm.weight]
+[1ALoading weights:  92%|█████████▏| 402/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.q_norm.weight]
+[1ALoading weights:  92%|█████████▏| 403/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.q_proj.weight]
+[1ALoading weights:  92%|█████████▏| 403/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.q_proj.weight]
+[1ALoading weights:  92%|█████████▏| 404/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.v_proj.weight]
+[1ALoading weights:  92%|█████████▏| 404/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.32.self_attn.v_proj.weight]
+[1ALoading weights:  92%|█████████▏| 405/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.input_layernorm.weight] 
+[1ALoading weights:  92%|█████████▏| 405/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.input_layernorm.weight]
+[1ALoading weights:  93%|█████████▎| 406/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.down_proj.weight]  
+[1ALoading weights:  93%|█████████▎| 406/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.down_proj.weight]
+[1ALoading weights:  93%|█████████▎| 407/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.gate_proj.weight]
+[1ALoading weights:  93%|█████████▎| 407/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.gate_proj.weight]
+[1ALoading weights:  93%|█████████▎| 408/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.up_proj.weight]  
+[1ALoading weights:  93%|█████████▎| 408/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.mlp.up_proj.weight]
+[1ALoading weights:  93%|█████████▎| 409/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.post_attention_layernorm.weight]
+[1ALoading weights:  93%|█████████▎| 409/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.post_attention_layernorm.weight]
+[1ALoading weights:  94%|█████████▎| 410/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.k_norm.weight]        
+[1ALoading weights:  94%|█████████▎| 410/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.k_norm.weight]
+[1ALoading weights:  94%|█████████▍| 411/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.k_proj.weight]
+[1ALoading weights:  94%|█████████▍| 411/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.k_proj.weight]
+[1ALoading weights:  94%|█████████▍| 412/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.o_proj.weight]
+[1ALoading weights:  94%|█████████▍| 412/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.o_proj.weight]
+[1ALoading weights:  94%|█████████▍| 413/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.q_norm.weight]
+[1ALoading weights:  94%|█████████▍| 413/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.q_norm.weight]
+[1ALoading weights:  95%|█████████▍| 414/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.q_proj.weight]
+[1ALoading weights:  95%|█████████▍| 414/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.q_proj.weight]
+[1ALoading weights:  95%|█████████▍| 415/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.v_proj.weight]
+[1ALoading weights:  95%|█████████▍| 415/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.33.self_attn.v_proj.weight]
+[1ALoading weights:  95%|█████████▍| 416/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.input_layernorm.weight] 
+[1ALoading weights:  95%|█████████▍| 416/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.input_layernorm.weight]
+[1ALoading weights:  95%|█████████▌| 417/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.down_proj.weight]  
+[1ALoading weights:  95%|█████████▌| 417/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.down_proj.weight]
+[1ALoading weights:  95%|█████████▌| 418/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.gate_proj.weight]
+[1ALoading weights:  95%|█████████▌| 418/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.gate_proj.weight]
+[1ALoading weights:  96%|█████████▌| 419/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.up_proj.weight]  
+[1ALoading weights:  96%|█████████▌| 419/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.mlp.up_proj.weight]
+[1ALoading weights:  96%|█████████▌| 420/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.post_attention_layernorm.weight]
+[1ALoading weights:  96%|█████████▌| 420/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.post_attention_layernorm.weight]
+[1ALoading weights:  96%|█████████▌| 421/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.k_norm.weight]        
+[1ALoading weights:  96%|█████████▌| 421/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.k_norm.weight]
+[1ALoading weights:  96%|█████████▋| 422/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.k_proj.weight]
+[1ALoading weights:  96%|█████████▋| 422/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.k_proj.weight]
+[1ALoading weights:  97%|█████████▋| 423/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.o_proj.weight]
+[1ALoading weights:  97%|█████████▋| 423/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.o_proj.weight]
+[1ALoading weights:  97%|█████████▋| 424/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.q_norm.weight]
+[1ALoading weights:  97%|█████████▋| 424/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.q_norm.weight]
+[1ALoading weights:  97%|█████████▋| 425/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.q_proj.weight]
+[1ALoading weights:  97%|█████████▋| 425/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.q_proj.weight]
+[1ALoading weights:  97%|█████████▋| 426/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.v_proj.weight]
+[1ALoading weights:  97%|█████████▋| 426/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.34.self_attn.v_proj.weight]
+[1ALoading weights:  97%|█████████▋| 427/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.input_layernorm.weight] 
+[1ALoading weights:  97%|█████████▋| 427/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.input_layernorm.weight]
+[1ALoading weights:  98%|█████████▊| 428/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.down_proj.weight]  
+[1ALoading weights:  98%|█████████▊| 428/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.down_proj.weight]
+[1ALoading weights:  98%|█████████▊| 429/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.gate_proj.weight]
+[1ALoading weights:  98%|█████████▊| 429/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.gate_proj.weight]
+[1ALoading weights:  98%|█████████▊| 430/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.up_proj.weight]  
+[1ALoading weights:  98%|█████████▊| 430/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.mlp.up_proj.weight]
+[1ALoading weights:  98%|█████████▊| 431/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.post_attention_layernorm.weight]
+[1ALoading weights:  98%|█████████▊| 431/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.post_attention_layernorm.weight]
+[1ALoading weights:  99%|█████████▊| 432/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.k_norm.weight]        
+[1ALoading weights:  99%|█████████▊| 432/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.k_norm.weight]
+[1ALoading weights:  99%|█████████▉| 433/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.k_proj.weight]
+[1ALoading weights:  99%|█████████▉| 433/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.k_proj.weight]
+[1ALoading weights:  99%|█████████▉| 434/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.o_proj.weight]
+[1ALoading weights:  99%|█████████▉| 434/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.o_proj.weight]
+[1ALoading weights:  99%|█████████▉| 435/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.q_norm.weight]
+[1ALoading weights:  99%|█████████▉| 435/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.q_norm.weight]
+[1ALoading weights: 100%|█████████▉| 436/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.q_proj.weight]
+[1ALoading weights: 100%|█████████▉| 436/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.q_proj.weight]
+[1ALoading weights: 100%|█████████▉| 437/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.v_proj.weight]
+[1ALoading weights: 100%|█████████▉| 437/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.layers.35.self_attn.v_proj.weight]
+[1ALoading weights: 100%|██████████| 438/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.norm.weight]                      
+[1ALoading weights: 100%|██████████| 438/438 [00:00<00:00, 2147.93it/s, Materializing param=transformer.norm.weight]
+[1ALoading weights: 100%|██████████| 438/438 [00:00<00:00, 2959.82it/s, Materializing param=transformer.norm.weight]
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_bakeoff.py", line 106, in moss
+    b = proc([conv], mode="generation")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/models/hf/modules/transformers_modules/OpenMOSS_hyphen_Team/MOSS_hyphen_TTS_hyphen_Local_hyphen_Transformer_hyphen_v1_dot_5/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py", line 513, in __call__
+    direct_codes = self._try_build_direct_codes(conversation, mode, n_vq)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/models/hf/modules/transformers_modules/OpenMOSS_hyphen_Team/MOSS_hyphen_TTS_hyphen_Local_hyphen_Transformer_hyphen_v1_dot_5/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py", line 475, in _try_build_direct_codes
+    return self._build_generation_or_voice_clone_codes(conversation[-1], n_vq)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/models/hf/modules/transformers_modules/OpenMOSS_hyphen_Team/MOSS_hyphen_TTS_hyphen_Local_hyphen_Transformer_hyphen_v1_dot_5/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py", line 395, in _build_generation_or_voice_clone_codes
+    audio_codes_list = self._resolve_audio_items(message.get("audio_codes_list", []), n_vq)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/models/hf/modules/transformers_modules/OpenMOSS_hyphen_Team/MOSS_hyphen_TTS_hyphen_Local_hyphen_Transformer_hyphen_v1_dot_5/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py", line 595, in _resolve_audio_items
+    encoded = self.encode_audios_from_path(paths, n_vq=n_vq)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/models/hf/modules/transformers_modules/OpenMOSS_hyphen_Team/MOSS_hyphen_TTS_hyphen_Local_hyphen_Transformer_hyphen_v1_dot_5/d6c6076c164060c822fbc6ef9fce409cb5f99cc6/processing_moss_tts.py", line 860, in encode_audios_from_path
+    wav, sr = torchaudio.load(str(wav_path))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torchaudio/__init__.py", line 86, in load
+    return load_with_torchcodec(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torchaudio/_torchcodec.py", line 82, in load_with_torchcodec
+    from torchcodec.decoders import AudioDecoder
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/__init__.py", line 10, in <module>
+    from . import decoders, samplers  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/decoders/__init__.py", line 7, in <module>
+    from .._core import AudioStreamMetadata, VideoStreamMetadata
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/_core/__init__.py", line 8, in <module>
+    from ._metadata import (
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/_core/_metadata.py", line 16, in <module>
+    from torchcodec._core.ops import (
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/_core/ops.py", line 84, in <module>
+    load_torchcodec_shared_libraries()
+  File "/usr/local/lib/python3.11/site-packages/torchcodec/_core/ops.py", line 69, in load_torchcodec_shared_libraries
+    raise RuntimeError(
+RuntimeError: Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, and 7 on all platforms, and 8 on Mac and Linux.
+          2. The PyTorch version (2.9.1+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 8: Could not load this library: /usr/local/lib/python3.11/site-packages/torchcodec/libtorchcodec_core8.so
+FFmpeg version 7: Could not load this library: /usr/local/lib/python3.11/site-packages/torchcodec/libtorchcodec_core7.so
+FFmpeg version 6: Could not load this library: /usr/local/lib/python3.11/site-packages/torchcodec/libtorchcodec_core6.so
+FFmpeg version 5: Could not load this library: /usr/local/lib/python3.11/site-packages/torchcodec/libtorchcodec_core5.so
+FFmpeg version 4: Could not load this library: /usr/local/lib/python3.11/site-packages/torchcodec/libtorchcodec_core4.so
+[end of libtorchcodec loading traceback].
+
+################################################################################
+#             Something with the Modal installation seems broken.              #
+#           Please email support@modal.com and we will try to help!            #
+################################################################################
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 189, in _run_module_as_main
+  File "<frozen runpy>", line 112, in _get_module_details
+  File "/pkg/modal/__init__.py", line 13, in <module>
+    from . import billing, experimental, types
+  File "/pkg/modal/experimental/__init__.py", line 12, in <module>
+    from .._functions import _Function
+  File "/pkg/modal/_functions.py", line 25, in <module>
+    from ._function_variants import _FunctionOptions, _make_function_variant
+  File "/pkg/modal/_function_variants.py", line 21, in <module>
+    from ._utils.mount_utils import validate_volumes, validate_volumes_by_object_id
+  File "/pkg/modal/_utils/mount_utils.py", line 11, in <module>
+    from ..volume import _Volume
+  File "/pkg/modal/volume.py", line 486, in <module>
+    class _Volume(_Object, type_prefixes=("vo",)):
+  File "/pkg/modal/volume.py", line 697, in _Volume
+    def _get_version_proto(version: int | None) -> api_pb2.VolumeFsVersion.ValueType:
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/google/protobuf/internal/enum_type_wrapper.py", line 114, in __getattr__
+    raise AttributeError('Enum {} has no value defined for name {!r}'.format(
+AttributeError: Enum VolumeFsVersion has no value defined for name 'ValueType'
+Function fu-h3N8qX1R6crhWDio3VWQyl failed during startup.
+Runner failed with exit code: 1
