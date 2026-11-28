@@ -1,0 +1,7 @@
+{
+ "higgs": {
+  "ok": false,
+  "error": "TimeoutError()",
+  "secs": 3300
+ }
+}
