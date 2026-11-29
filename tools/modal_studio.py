@@ -17,7 +17,7 @@ vol = modal.Volume.from_name("history-models", create_if_missing=True)
 CACHE = "/models"
 ENV = {"HF_HOME": f"{CACHE}/hf", "HF_HUB_ENABLE_HF_TRANSFER": "1"}
 base = modal.Image.debian_slim(python_version="3.11").apt_install("git", "ffmpeg", "libsndfile1", "sox").pip_install("hf_transfer", "huggingface_hub").env(ENV)
-img_image = base.pip_install("torch==2.7.1", "git+https://github.com/huggingface/diffusers", "transformers", "accelerate", "sentencepiece", "pillow")
+img_image = base.pip_install("torch==2.7.1", "git+https://github.com/huggingface/diffusers", "transformers", "accelerate", "sentencepiece", "pillow", "peft")
 tts_image = base.pip_install("torch==2.7.1", "torchaudio==2.7.1", "qwen-tts", "soundfile", "numpy")
 PAUSE_SENTENCE, PAUSE_PARAGRAPH = 0.32, 0.7
 
