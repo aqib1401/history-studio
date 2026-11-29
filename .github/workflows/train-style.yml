@@ -1,0 +1,27 @@
+name: Train style LoRA (Modal)
+on:
+  workflow_dispatch:
+    inputs:
+      steps: { description: "Training steps", default: "2000" }
+permissions: { contents: write }
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q modal pyyaml
+      - name: Train on Modal
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          PYTHONUNBUFFERED: "1"
+        run: modal run tools/train_style_lora.py --steps ${{ github.event.inputs.steps }}
+      - name: Commit samples
+        if: always()
+        run: |
+          git config user.name "History Studio Bot" && git config user.email "bot@history-studio.local"
+          git add assets/style_lora/samples && git commit -m "style LoRA samples [skip ci]" || echo nothing
+          git pull --rebase -q && git push -q
