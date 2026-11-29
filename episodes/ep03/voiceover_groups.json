@@ -1,77 +1,440 @@
 [
  {
   "start": 0.0,
-  "end": 6.64,
-  "text": "In twelve fifty-eight, the Mongols destroyed Baghdad, the greatest city in the Islamic world."
+  "end": 4.96,
+  "text": "In twelve sixty, the most terrifying army on Earth sent Egypt a letter.",
+  "speaker": "narrator"
  },
  {
-  "start": 7.02,
-  "end": 13.42,
-  "text": "Two years later, their armies rode into Syria, and it looked as if nothing on Earth could stop them."
+  "start": 5.28,
+  "end": 10.24,
+  "text": "It basically said: surrender, or we do to you what we did to Baghdad.",
+  "speaker": "narrator"
  },
  {
-  "start": 13.8,
-  "end": 20.12,
-  "text": "But in Egypt, a man was waiting for them, a man who had once been sold in a slave market."
+  "start": 10.56,
+  "end": 11.84,
+  "text": "Egypt's reply?",
+  "speaker": "narrator"
  },
  {
-  "start": 20.87,
-  "end": 22.87,
-  "text": "His name was Baybars."
+  "start": 12.54,
+  "end": 16.54,
+  "text": "They cut off the messengers' heads, and hung them on the city gate.",
+  "speaker": "narrator"
  },
  {
-  "start": 23.25,
-  "end": 27.89,
-  "text": "He was born a Kipchak Turk, on the grasslands north of the Black Sea."
+  "start": 16.86,
+  "end": 21.58,
+  "text": "And the man who would finish that fight had once been sold at a slave market.",
+  "speaker": "narrator"
  },
  {
-  "start": 28.27,
-  "end": 32.03,
-  "text": "As a boy he was captured, and sold as a slave."
+  "start": 21.9,
+  "end": 22.7,
+  "text": "Twice.",
+  "speaker": "narrator"
  },
  {
-  "start": 32.41,
-  "end": 39.93,
-  "text": "He ended up in Egypt, in the Mamluk corps, an army of enslaved soldiers, trained from childhood to fight."
+  "start": 23.02,
+  "end": 25.66,
+  "text": "Because the first buyer returned him.",
+  "speaker": "narrator"
  },
  {
-  "start": 40.68,
-  "end": 46.04,
-  "text": "Baybars rose through its ranks, until he was one of its most feared commanders."
+  "start": 26.36,
+  "end": 27.8,
+  "text": "Let's back up.",
+  "speaker": "narrator"
  },
  {
-  "start": 46.42,
-  "end": 53.7,
-  "text": "In September twelve sixty, at a place called Ain Jalut, the Spring of Goliath, the Mamluks met the Mongols."
+  "start": 28.12,
+  "end": 34.44,
+  "text": "Two years earlier, the Mongols reached Baghdad, the richest city in the Islamic world.",
+  "speaker": "narrator"
  },
  {
-  "start": 54.08,
-  "end": 60.32,
-  "text": "Baybars led the vanguard, and drew the Mongols toward the hills, where the main army was waiting."
+  "start": 34.76,
+  "end": 36.76,
+  "text": "They didn't conquer it.",
+  "speaker": "narrator"
  },
  {
-  "start": 60.7,
-  "end": 62.54,
-  "text": "The Mongol army broke."
+  "start": 37.08,
+  "end": 38.44,
+  "text": "They erased it.",
+  "speaker": "narrator"
  },
  {
-  "start": 63.29,
-  "end": 66.73,
-  "text": "It was a rare defeat, and it stopped their advance into Egypt."
+  "start": 38.76,
+  "end": 43.4,
+  "text": "Books were dumped in the river, and hundreds of thousands of people were killed.",
+  "speaker": "narrator"
  },
  {
-  "start": 67.11,
-  "end": 71.19,
-  "text": "Weeks later, Baybars killed the Sultan, and took the throne himself."
+  "start": 43.72,
+  "end": 44.76,
+  "text": "And the Caliph?",
+  "speaker": "narrator"
  },
  {
-  "start": 71.57,
-  "end": 76.21,
-  "text": "The boy who had been sold as a slave now ruled Egypt and Syria."
+  "start": 45.46,
+  "end": 54.5,
+  "text": "According to the story, they rolled him up in a carpet and trampled him with horses, because Mongols had a rule about not spilling royal blood.",
+  "speaker": "narrator"
  },
  {
-  "start": 76.59,
-  "end": 83.23,
-  "text": "For seventeen years, he would fight the Mongols again and again, and he never let them take Egypt."
+  "start": 54.82,
+  "end": 56.5,
+  "text": "Very considerate.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 57.2,
+  "end": 59.52,
+  "text": "Next stop: Syria.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 59.84,
+  "end": 61.2,
+  "text": "Aleppo falls.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 61.52,
+  "end": 64.48,
+  "text": "Damascus opens its gates without a fight.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 64.8,
+  "end": 68.56,
+  "text": "Now there's exactly one power left between the Mongols and Africa.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 68.88,
+  "end": 69.68,
+  "text": "Egypt.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 70.38,
+  "end": 71.82,
+  "text": "Meet our guy.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 72.14,
+  "end": 76.38,
+  "text": "Born on the grasslands north of the Black Sea, a Kipchak Turk.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 76.7,
+  "end": 81.82,
+  "text": "Big, loud, blue eyes, and one eye with a white spot in it.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 82.14,
+  "end": 85.26,
+  "text": "As a teenager, he's captured and sold.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 85.58,
+  "end": 91.34,
+  "text": "A buyer in Syria pays for him, takes one look at that eye, and goes: yeah, no.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 91.66,
+  "end": 92.46,
+  "text": "Refund.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 92.78,
+  "end": 95.34,
+  "text": "Imagine being returned like a broken toaster.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 95.66,
+  "end": 97.18,
+  "text": "That's Baybars.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 97.88,
+  "end": 102.28,
+  "text": "He's sold again, and ends up in Egypt, in the Mamluks.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 102.6,
+  "end": 106.44,
+  "text": "Quick explainer: Mamluks were slave soldiers.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 106.76,
+  "end": 115.64,
+  "text": "They were bought as boys, trained for years in riding, archery and killing, and then freed, and they became the toughest army in the region.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 115.96,
+  "end": 120.44,
+  "text": "Egypt's sultans thought: an army that owes us everything.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 120.76,
+  "end": 122.6,
+  "text": "What could go wrong?",
+  "speaker": "narrator"
+ },
+ {
+  "start": 123.3,
+  "end": 124.42,
+  "text": "Everything.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 124.74,
+  "end": 132.42,
+  "text": "In twelve fifty, the Mamluks killed their own sultan, and Baybars was one of the men holding a sword.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 132.74,
+  "end": 140.34,
+  "text": "So by twelve sixty, Egypt is ruled by a Mamluk sultan named Qutuz, and Baybars is his most dangerous commander.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 140.66,
+  "end": 145.14,
+  "text": "Two men who don't trust each other, about to face the Mongols together.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 145.46,
+  "end": 146.82,
+  "text": "Great team building.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 147.52,
+  "end": 148.08,
+  "text": "Then, luck.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 148.4,
+  "end": 151.04,
+  "text": "The Great Khan dies, back in Mongolia.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 151.36,
+  "end": 159.92,
+  "text": "The Mongol commander, Hulegu, takes most of his army home for the succession drama, and leaves a smaller force under a general named Kitbuqa.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 160.24,
+  "end": 162.0,
+  "text": "Still dangerous.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 162.32,
+  "end": 163.68,
+  "text": "Still undefeated.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 164.0,
+  "end": 164.88,
+  "text": "Just less.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 165.58,
+  "end": 168.06,
+  "text": "The Mongols want our surrender.",
+  "speaker": "qutuz"
+ },
+ {
+  "start": 168.76,
+  "end": 170.44,
+  "text": "So what do we send back?",
+  "speaker": "baybars"
+ },
+ {
+  "start": 171.14,
+  "end": 174.98,
+  "text": "Their messengers. In pieces.",
+  "speaker": "qutuz"
+ },
+ {
+  "start": 175.68,
+  "end": 177.28,
+  "text": "September, twelve sixty.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 177.6,
+  "end": 179.68,
+  "text": "A valley called Ain Jalut.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 180.0,
+  "end": 181.76,
+  "text": "The Spring of Goliath.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 182.08,
+  "end": 182.72,
+  "text": "Fitting.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 183.04,
+  "end": 188.4,
+  "text": "Baybars leads the vanguard, starts the fight, then pretends to run away.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 188.72,
+  "end": 194.08,
+  "text": "And the Mongols, the people who invented the fake retreat, fall for a fake retreat.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 194.4,
+  "end": 199.28,
+  "text": "They chase him straight into the hills, where the main Mamluk army is waiting.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 199.6,
+  "end": 203.12,
+  "text": "Kitbuqa is killed, and the Mongol army breaks.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 203.44,
+  "end": 207.84,
+  "text": "For the first time, someone has beaten them in open battle, and made it stick.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 208.54,
+  "end": 212.46,
+  "text": "Baybars asks for his reward: Aleppo.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 212.78,
+  "end": 214.22,
+  "text": "Qutuz says no.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 214.54,
+  "end": 215.66,
+  "text": "Big mistake.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 215.98,
+  "end": 223.26,
+  "text": "On the ride home, during a hunt, Baybars and his friends kill Qutuz, and Baybars takes the throne.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 223.58,
+  "end": 227.5,
+  "text": "The refund slave is now Sultan of Egypt and Syria.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 228.2,
+  "end": 229.48,
+  "text": "And he's good at it.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 229.8,
+  "end": 232.2,
+  "text": "He rules for seventeen years.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 232.52,
+  "end": 238.2,
+  "text": "He builds a relay of horses and pigeons that gets news from Damascus to Cairo in about four days.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 238.52,
+  "end": 242.2,
+  "text": "Crusader castles fall, one after another.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 242.52,
+  "end": 250.36,
+  "text": "When he takes Antioch, he writes its prince a letter describing exactly what happened to his city, since the prince wasn't there to see it.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 250.68,
+  "end": 251.24,
+  "text": "Petty.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 251.56,
+  "end": 252.92,
+  "text": "Legendary.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 253.62,
+  "end": 255.54,
+  "text": "The ending?",
+  "speaker": "narrator"
+ },
+ {
+  "start": 256.24,
+  "end": 263.28,
+  "text": "One popular account says Baybars poisoned a cup meant for someone else, then drank from it himself by mistake.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 263.6,
+  "end": 266.24,
+  "text": "Historians aren't sure it happened.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 266.56,
+  "end": 270.64,
+  "text": "But honestly, it's the most Baybars ending possible.",
+  "speaker": "narrator"
+ },
+ {
+  "start": 270.96,
+  "end": 274.8,
+  "text": "The man nobody wanted stopped the army nobody could stop.",
+  "speaker": "narrator"
  }
 ]
