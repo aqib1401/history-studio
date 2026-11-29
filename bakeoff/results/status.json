@@ -1,18 +1,14 @@
 {
- "indextts2": {
-  "ok": false,
-  "files": [],
-  "secs": 715
- },
- "voicedesign": {
+ "zimage": {
   "ok": true,
   "files": [
-   "voices/design_american_storyteller.wav",
-   "voices/design_british_elder.wav",
-   "voices/design_female_historian.wav",
-   "voices/design_fireside_sage.wav",
-   "voices/design_young_suspense.wav"
+   "images/zimage_doodle_baybars.png",
+   "images/zimage_doodle_pope.png",
+   "images/zimage_flat_baybars.png",
+   "images/zimage_flat_pope.png",
+   "images/zimage_paper_baybars.png",
+   "images/zimage_paper_pope.png"
   ],
-  "secs": 946
+  "secs": 350
  }
 }
