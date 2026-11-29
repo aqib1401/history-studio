@@ -1,26 +1,26 @@
 [
  {
-  "id": "s01",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. a grand royal caravan leaving the walled city of Niani in the Mali Empire at dawn, West African Sudano-Sahelian adobe architecture like the Great Mosque of Djenne: smooth rounded sand-coloured mud-plaster walls, rows of wooden beams sticking out of the walls, tall cone-topped buttresses, flat roofs; absolutely no stone castles, no European towers, hundreds of camels and horses, people in white and indigo robes, golden banners, warm orange sunrise, wide cinematic shot. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "paper_baybars",
+  "prompt": "Layered cut-paper illustration, simple flat paper shapes with soft drop shadows between layers, muted warm colours of brick red, navy, mustard and cream, minimal detail, characters made of a few paper pieces with tiny dot eyes. A Mamluk commander in a turban and helmet on horseback on a small hill, three soldiers with spears and flags behind him. Plain beige paper background. 16:9, no text."
  },
  {
-  "id": "s02",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. portrait of Mansa Musa, a regal West African king in his thirties with dark brown skin and a short neat black beard, wearing a tall white turban wrapped with gold bands, flowing robes of deep green and gold, heavy gold necklaces and bracelets sitting on a carved wooden throne under a gold and green canopy, calm and confident expression, three-quarter view, medium shot, a royal court with pillars behind him. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "paper_pope",
+  "prompt": "Layered cut-paper illustration, simple flat paper shapes with soft drop shadows between layers, muted warm colours of brick red, navy, mustard and cream, minimal detail, characters made of a few paper pieces with tiny dot eyes. A medieval pope sitting on a throne pointing angrily at a skeleton dressed in red robes, propped up on a wooden chair. Plain beige paper background. 16:9, no text."
  },
  {
-  "id": "s05",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. an enormous caravan crossing golden desert dunes, a long line of camels loaded with chests and sacks of gold, thousands of travellers on foot and on horseback, banners, dust, the line stretching to the horizon, wide shot, afternoon. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "flat_baybars",
+  "prompt": "Minimal flat vector illustration, no outlines, simple geometric shapes, strict palette of navy, burnt orange, cream and teal, subtle paper grain, lots of empty space. A Mamluk commander in a turban and helmet on horseback on a small hill, three soldiers with spears and flags behind him. Simple faces with dot eyes. 16:9, no text."
  },
  {
-  "id": "s08",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. medieval Cairo in the 1300s seen from the Nile, slender Mamluk stone minarets and ribbed domes, the Citadel on a hill, flat-roofed houses, sailing boats on the river, a long caravan of camels arriving along the riverbank, golden afternoon light. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "flat_pope",
+  "prompt": "Minimal flat vector illustration, no outlines, simple geometric shapes, strict palette of navy, burnt orange, cream and teal, subtle paper grain, lots of empty space. A medieval pope sitting on a throne pointing angrily at a skeleton dressed in red robes, propped up on a wooden chair. Simple faces with dot eyes. 16:9, no text."
  },
  {
-  "id": "s12",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. a frustrated money changer in medieval Cairo sitting at a low table piled with gold coins, holding his head in his hands, a balance scale tipped over, merchants arguing behind him in a bazaar, dramatic light. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "doodle_baybars",
+  "prompt": "Hand-drawn felt-tip marker doodle on aged parchment paper, wobbly confident black lines, flat colour fills slightly outside the lines, simple characters with expressive faces. A Mamluk commander in a turban and helmet on horseback on a small hill, three soldiers with spears and flags behind him. Very sparse. 16:9, no text."
  },
  {
-  "id": "s14",
-  "prompt": "2D digital cartoon illustration for a history documentary channel. Clean bold dark outlines, flat cel-shaded colours with soft painted shading, warm earthy palette of sand, terracotta, olive green, deep red and dusty blue. Simple stylised characters with rounded heads and small expressive eyes. Detailed painterly backgrounds, cinematic 16:9 composition. the Djinguereber mosque of Timbuktu, West African Sudano-Sahelian adobe architecture like the Great Mosque of Djenne: smooth rounded sand-coloured mud-plaster walls, rows of wooden beams sticking out of the walls, tall cone-topped buttresses, flat roofs; absolutely no stone castles, no European towers, a squat pyramid-shaped mud minaret bristling with wooden beams, students and scholars in robes sitting in the sandy courtyard with wooden writing boards, clear blue sky. No text, no letters, no captions, no watermark, no signature, no border."
+  "id": "doodle_pope",
+  "prompt": "Hand-drawn felt-tip marker doodle on aged parchment paper, wobbly confident black lines, flat colour fills slightly outside the lines, simple characters with expressive faces. A medieval pope sitting on a throne pointing angrily at a skeleton dressed in red robes, propped up on a wooden chair. Very sparse. 16:9, no text."
  }
 ]
