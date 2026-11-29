@@ -398,6 +398,8 @@ def build():
     aud = "".join(f'      <audio id="fx{k}" class="clip" src="assets/sfx/{f}" data-start="{max(0,s):.3f}" data-duration="{min(d, TOTAL-max(0,s)):.2f}" data-track-index="{5+k}" data-volume="{v}"></audio>\n'
                   for k, (f, s, v, d) in enumerate(sfx))
     mu = SB.get("music", {"track": "fate.mp3", "volume": 0.13})
+    brand_div = (f'      <div id="brand" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;right:46px;top:38px;z-index:95;pointer-events:none;font-family:Lilita;font-size:34px;letter-spacing:.08em;color:#FFF6E2;-webkit-text-stroke:7px #2B2230;paint-order:stroke fill;opacity:.85">{SB["brand"]}</div>\n'
+                 if SB.get("brand") else "")
     index = f"""<!doctype html>
 <html lang="en" data-resolution="landscape">
   <head>
@@ -414,8 +416,7 @@ def build():
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}">
 {hosts}      <div id="vignette" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;inset:0;z-index:90;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(30,15,10,.38) 100%)"></div>
       <div id="grain" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;inset:0;z-index:91;pointer-events:none;background:url(assets/grain.png);opacity:.07;mix-blend-mode:overlay"></div>
-      <div id="brand" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;right:46px;top:38px;z-index:95;pointer-events:none;font-family:Lilita;font-size:34px;letter-spacing:.08em;color:#FFF6E2;-webkit-text-stroke:7px #2B2230;paint-order:stroke fill;opacity:.85">{SB.get("brand","PAPER EMPIRES")}</div>
-      <audio id="vo" class="clip" src="assets/vo.wav" data-start="{OFF}" data-track-index="3" data-volume="1"></audio>
+{brand_div}      <audio id="vo" class="clip" src="assets/vo.wav" data-start="{OFF}" data-track-index="3" data-volume="1"></audio>
       <audio id="music" class="clip" src="assets/music/{mu['track']}" data-start="0" data-duration="{TOTAL}" data-track-index="4" data-volume="{mu['volume']}" data-fade-in="1" data-fade-out="2.5"></audio>
 {aud}    </div>
     <script>
