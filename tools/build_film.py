@@ -376,7 +376,7 @@ def build():
                   f'data-start="{t0:.3f}" data-duration="{dur:.3f}" data-track-index="{i % 2}" data-track-kind="graphics" '
                   f'data-width="{W}" data-height="{H}" style="z-index:{i+1}"></div>\n')
         if shot["type"] in ("map", "title", "route", "chart"):
-            sfx.append(("whoosh.wav", t0 - 0.2, 0.45))
+            sfx.append(("swell.wav", t0 - 0.55, 0.5))
         if shot["type"] in ("map", "route"):
             sfx.append(("paper.wav", t0 + 0.1, 0.4))
             if shot.get("ruler"): sfx.append(("pin.wav", at(shot["ruler"]) + .05, 0.4))
@@ -387,10 +387,15 @@ def build():
         ov = shot.get("overlay")
         if ov and ov["kind"] in ("year", "end"):
             sfx.append(("boom.wav", at(ov["at"]) - .05, 0.7))
-    sfx.insert(0, ("sea.wav", 0, 0.3))
-    DUR = {"sea.wav": 10.0, "boom.wav": 2.4, "whoosh.wav": 0.9, "pin.wav": 0.18, "paper.wav": 0.6}
-    aud = "".join(f'      <audio id="fx{k}" class="clip" src="assets/sfx/{f}" data-start="{max(0,s):.3f}" data-duration="{min(DUR[f], TOTAL-max(0,s)):.2f}" data-track-index="{5+k}" data-volume="{v}"></audio>\n'
-                  for k, (f, s, v) in enumerate(sfx))
+        for fx in shot.get("sfx", []):  # per-shot sound design: {"file": "army_charge.mp3", "at": "phrase" (optional), "offset": 0, "vol": 0.5, "dur": 4}
+            st = (at(fx["at"]) if fx.get("at") else t0 + XF) + fx.get("offset", 0)
+            sfx.append((fx["file"], st, fx.get("vol", 0.5), fx.get("dur", min(dur, 8))))
+    amb = SB.get("ambience")
+    if amb: sfx.insert(0, (amb["file"], 0, amb.get("vol", 0.3), amb.get("dur", 10.0)))
+    DUR = {"sea.wav": 10.0, "boom.wav": 2.4, "swell.wav": 1.1, "pin.wav": 0.18, "paper.wav": 0.6}
+    sfx = [x if len(x) == 4 else (*x, DUR[x[0]]) for x in sfx]
+    aud = "".join(f'      <audio id="fx{k}" class="clip" src="assets/sfx/{f}" data-start="{max(0,s):.3f}" data-duration="{min(d, TOTAL-max(0,s)):.2f}" data-track-index="{5+k}" data-volume="{v}"></audio>\n'
+                  for k, (f, s, v, d) in enumerate(sfx))
     mu = SB.get("music", {"track": "fate.mp3", "volume": 0.13})
     index = f"""<!doctype html>
 <html lang="en" data-resolution="landscape">
