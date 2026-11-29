@@ -1,12 +1,13 @@
 {
-  "model": "@cf/black-forest-labs/flux-2-klein-4b",
-  "width": 1344,
-  "height": 768,
+ "width": 1344,
+ "height": 768,
+ "prefix": "pprcut style,",
+ "suffix": "layered cut paper and felt illustration, simple faces with dot eyes and small expressive eyebrows, muted palette of brick red, navy, mustard, cream and warm brown, beige paper background",
+ "lora": "lora_runs/pprcut_style/pprcut_style_000001500.safetensors",
+ "lora_scale": 1.0,
+ "image_model": "Tongyi-MAI/Z-Image-Turbo + pprcut style LoRA (step 1500), Modal",
+ "previous_style": {
   "prefix": "Hand-drawn 2D cartoon illustration for an animated history documentary. Clean confident black ink outlines of varying thickness, flat cel-shaded colours with one soft shadow tone, muted warm palette of sand, ochre, terracotta, olive, teal, deep red and dusty blue, soft painted gradient sky with simple outlined clouds. Simple stylised people with round heads, small dot eyes and clear readable expressions, historically accurate clothing, armour and architecture for the period. One clear focal subject, uncluttered composition with generous negative space, cinematic wide framing with distinct foreground, midground and background layers.",
-  "suffix": "No text, no letters, no captions, no watermark, no signature, no border, not photorealistic, not 3D.",
-  "style_ref_note": "Image 0 is the style reference: match its art style, line work, shading and colour palette exactly.",
-  "char_ref_note": "The reference image shows the main character: keep the exact same face, beard, skin tone, turban and clothing.",
-  "use_style_ref": false,
-  "style_ref_note_doc": "Off by default: a scene used as style reference also copies its buildings and composition. The shared prefix keeps the look consistent.",
-  "image_model": "Tongyi-MAI/Z-Image-Turbo (Modal)"
+  "suffix": "No text, no letters, no captions, no watermark, no signature, no border, not photorealistic, not 3D."
+ }
 }

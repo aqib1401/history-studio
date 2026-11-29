@@ -1,5 +1,5 @@
 {
- "title": "Baybars: the slave who stopped the Mongols",
+ "title": "Baybars: the refund slave who stopped the Mongols",
  "voice_offset": 0.5,
  "tail": 4.5,
  "music": {
@@ -7,7 +7,10 @@
   "volume": 0.12
  },
  "cast": {
-  "baybars": "Baybars, a tall powerfully built Turkish Mamluk commander in his late thirties with fair skin, piercing pale blue eyes, a short reddish-brown beard and a stern face, wearing a pointed steel helmet wrapped in a white turban, golden lamellar armour over a crimson coat, and a curved sabre at his belt"
+  "baybars": "Baybars, a big broad-shouldered Turkish Mamluk commander with a short reddish-brown beard and pale blue eyes, a pointed gold helmet wrapped in a white turban, crimson coat with gold trim over navy armour, curved sabre at his belt",
+  "young": "a skinny Turkish teenage boy with messy light brown hair and pale blue eyes, one eye with a small white spot, in a ragged cream tunic",
+  "qutuz": "Sultan Qutuz, a lean stern Mamluk sultan with a neat black beard, a tall white turban with a gold band and a dark green robe",
+  "mongol": "Mongol warriors in fur-trimmed pointed hats and brown lamellar armour"
  },
  "shots": [
   {
@@ -15,33 +18,66 @@
    "at": 0,
    "type": "image",
    "motion": "push_in",
-   "prompt": "the walled round city of Baghdad in 1258 burning at dusk, columns of black smoke rising over domes and minarets beside the Tigris river, Mongol horse archers in fur hats and lamellar armour on a ridge in the foreground watching",
+   "prompt": "a Mongol rider in a fur-trimmed hat on a brown horse handing a rolled scroll with a red wax seal to a nervous Egyptian palace guard, a sandstone palace gate behind",
    "overlay": {
     "kind": "year",
-    "text": "1258",
-    "sub": "BAGHDAD",
-    "at": "twelve fifty-eight"
+    "text": "1260",
+    "sub": "CAIRO",
+    "at": "In twelve sixty"
    }
   },
   {
    "id": "s02",
-   "at": "Two years later",
+   "at": "It basically said",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "a smirking Mongol khan in a fur hat and gold-trimmed robe holding up a scroll, menacing, dark smoke clouds behind him"
+  },
+  {
+   "id": "s03",
+   "at": "Egypt's reply?",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{qutuz} with arms crossed and an unimpressed raised eyebrow, sitting on a golden throne"
+  },
+  {
+   "id": "s04",
+   "at": "They cut off the messengers' heads",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "the arched stone gate of Cairo with four tied cloth sacks hanging from hooks above the arch, two proud Mamluk guards standing below with spears"
+  },
+  {
+   "id": "s05",
+   "at": "And the man who would finish",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a busy medieval slave market with a wooden platform, {young} standing on it with his hands tied, merchants in turbans pointing at him"
+  },
+  {
+   "id": "s06",
+   "at": "Twice.",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "an annoyed rich merchant in a turban pushing {young} back toward a surprised slave trader, pointing at the boy's eye, comedic"
+  },
+  {
+   "id": "s07",
+   "at": "Let's back up",
    "type": "route",
    "map": "levant",
    "camera": {
-    "focus": "syria",
+    "focus": "baghdad",
     "from": 1.9,
-    "to": 1.55
+    "to": 1.6
    },
    "route": {
     "points": [
      "mongolwest",
-     "baghdad",
-     "aleppo",
-     "damascus"
+     "baghdad"
     ],
-    "from": "Two years later",
-    "to": "nothing on Earth"
+    "from": "Two years earlier",
+    "to": "richest city"
    },
    "area_labels": [
     {
@@ -50,107 +86,255 @@
      "size": 64,
      "color": "#C8322B",
      "opacity": 1,
-     "at": "Two years later"
+     "at": "Two years earlier"
     }
    ],
    "markers": [
     {
      "pt": "baghdad",
      "label": "BAGHDAD",
-     "at": "Two years later"
+     "at": "Baghdad"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "at": "They didn't conquer it",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "the round walled city of Baghdad with domes and a minaret on fire, dark paper smoke rising, {mongol} on horses in front watching",
+   "overlay": {
+    "kind": "year",
+    "text": "1258",
+    "sub": "BAGHDAD",
+    "at": "They didn't conquer it"
+   }
+  },
+  {
+   "id": "s09",
+   "at": "Books were dumped in the river",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "hundreds of books floating down a dark river, a sad old scholar in a turban kneeling on the bank holding his head"
+  },
+  {
+   "id": "s10",
+   "at": "And the Caliph?",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "an old caliph with a long white beard rolled up tightly inside a red patterned carpet, only his worried face showing, lying on the ground"
+  },
+  {
+   "id": "s11",
+   "at": "Very considerate.",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a Mongol warrior in a fur hat shrugging innocently with a polite smile, holding the end of a rolled carpet"
+  },
+  {
+   "id": "s12",
+   "at": "Next stop: Syria.",
+   "type": "route",
+   "map": "levant",
+   "camera": {
+    "focus": "syria",
+    "from": 1.8,
+    "to": 1.55
+   },
+   "route": {
+    "points": [
+     "baghdad",
+     "aleppo",
+     "damascus"
+    ],
+    "from": "Next stop",
+    "to": "without a fight"
+   },
+   "markers": [
+    {
+     "pt": "baghdad",
+     "label": "BAGHDAD",
+     "at": "Next stop"
     },
     {
      "pt": "aleppo",
      "label": "ALEPPO",
      "side": "left",
-     "at": "rode into Syria"
+     "at": "Aleppo falls"
     },
     {
      "pt": "damascus",
      "label": "DAMASCUS",
      "side": "left",
-     "at": "rode into Syria+0.5"
+     "at": "Damascus opens"
     },
     {
      "pt": "cairo",
-     "label": "CAIRO",
+     "label": "EGYPT",
      "side": "left",
-     "at": "nothing on Earth"
+     "at": "Egypt."
     }
    ]
   },
   {
-   "id": "s03",
-   "at": "But in Egypt",
+   "id": "s13",
+   "at": "Now there's exactly one power",
    "type": "image",
-   "motion": "push_in",
-   "prompt": "the stone citadel of Cairo on a hill at dusk, a lone armoured Mamluk warrior standing on the battlements looking east toward the desert, the city of minarets below, orange and purple sky"
+   "motion": "pull_out",
+   "prompt": "the Cairo citadel on a hill with minarets and domes beside the Nile, small pyramids far in the distance, calm before a storm"
   },
   {
-   "id": "s04",
-   "at": "His name was Baybars",
+   "id": "s14",
+   "at": "Meet our guy.",
    "type": "image",
-   "motion": "parallax_in",
-   "prompt": "three-quarter portrait of {baybars}, standing in a torch-lit stone hall with green banners behind him, confident and dangerous, medium shot",
+   "motion": "push_in",
+   "prompt": "wide green grasslands with round felt yurts and grazing horses, {young} riding a small pony, a big open sky",
    "overlay": {
-    "kind": "name",
-    "text": "BAYBARS",
-    "sub": "Mamluk commander, c. 1223 - 1277",
-    "at": "Baybars"
+    "kind": "chip",
+    "text": "KIPCHAK STEPPE",
+    "at": "Born on the grasslands"
    }
   },
   {
-   "id": "s05",
-   "at": "He was born a Kipchak",
-   "type": "route",
-   "map": "levant",
-   "camera": {
-    "focus": "steppe",
-    "from": 2.4,
-    "to": 2.1
-   },
-   "area_labels": [
-    {
-     "pt": "blacksea",
-     "label": "BLACK SEA",
-     "size": 54,
-     "color": "#DCE8FA",
-     "opacity": 0.9,
-     "at": "north of the Black Sea"
-    }
-   ],
-   "markers": [
-    {
-     "pt": "steppe",
-     "label": "KIPCHAK STEPPE",
-     "at": "Kipchak Turk"
-    }
-   ]
-  },
-  {
-   "id": "s06",
-   "at": "As a boy",
-   "type": "image",
-   "motion": "pan_right",
-   "prompt": "a crowded medieval slave market in a walled city square, a defiant young Turkish boy around fourteen with reddish hair and pale eyes standing among other captives on a wooden platform, merchants in turbans bargaining, sombre muted light"
-  },
-  {
-   "id": "s07",
-   "at": "He ended up in Egypt",
+   "id": "s15",
+   "at": "As a teenager",
    "type": "image",
    "motion": "pan_left",
-   "prompt": "young Mamluk recruits in red tunics training in the sandy courtyard of a Cairo fortress, practising mounted archery and sword drills under the eye of a stern instructor, stone arches and a minaret behind, bright morning light"
+   "prompt": "two slave traders in turbans leading {young} by a rope tied to his hands along a dusty road"
   },
   {
-   "id": "s08",
-   "at": "Baybars rose",
+   "id": "s16",
+   "at": "A buyer in Syria",
    "type": "image",
    "motion": "push_in",
-   "prompt": "{baybars} on a black warhorse in front of long rows of Mamluk cavalry with yellow banners, the soldiers raising their sabres to him, dust and sunlight"
+   "prompt": "a fat rich merchant in a big turban leaning in close and squinting suspiciously at the eye of {young}"
   },
   {
-   "id": "s09",
-   "at": "In September twelve sixty",
+   "id": "s17",
+   "at": "Imagine being returned",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "{young} sitting sadly inside a wooden crate tied with string like a returned parcel, comedic"
+  },
+  {
+   "id": "s18",
+   "at": "That's Baybars.",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "portrait of {baybars} as a grown man, arms crossed, confident smug grin",
+   "overlay": {
+    "kind": "name",
+    "text": "BAYBARS",
+    "sub": "Kipchak Turk, Mamluk",
+    "at": "That's Baybars"
+   }
+  },
+  {
+   "id": "s19",
+   "at": "He's sold again",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "a walled army barracks on an island in the river Nile with palm trees, lines of young recruits marching in"
+  },
+  {
+   "id": "s20",
+   "at": "Quick explainer",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "young Mamluk boys in matching red tunics practising archery on horseback while a shouting instructor with a whip points"
+  },
+  {
+   "id": "s21",
+   "at": "and then freed",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a proud row of Mamluk cavalry in matching navy and gold armour on cream horses, banners up"
+  },
+  {
+   "id": "s22",
+   "at": "What could go wrong?",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a naive smiling sultan on a throne while the armed Mamluk guards around him glance at him sideways with sly looks"
+  },
+  {
+   "id": "s23",
+   "at": "In twelve fifty",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a toppled golden throne and a fallen crown on a red carpet, a sword lying beside it",
+   "overlay": {
+    "kind": "year",
+    "text": "1250",
+    "sub": "MAMLUKS SEIZE EGYPT",
+    "at": "In twelve fifty"
+   }
+  },
+  {
+   "id": "s24",
+   "at": "So by twelve sixty",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{qutuz} on his throne with {baybars} standing beside him, both glancing at each other suspiciously from the corners of their eyes"
+  },
+  {
+   "id": "s25",
+   "at": "Great team building.",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "{qutuz} and {baybars} standing back to back with arms crossed, both annoyed, comedic"
+  },
+  {
+   "id": "s26",
+   "at": "Then, luck.",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a grand Mongol royal tent with white banners on the green steppe, mourning Mongol nobles bowing their heads, an empty throne"
+  },
+  {
+   "id": "s27",
+   "at": "The Mongol commander, Hulegu",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "the Mongol prince Hulegu in a golden fur hat riding away east with a long column of cavalry, waving over his shoulder"
+  },
+  {
+   "id": "s28",
+   "at": "and leaves a smaller force",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "Kitbuqa, a tough scarred Mongol general with a grey braided beard and a fur hat, standing in front of a small army of horse archers",
+   "overlay": {
+    "kind": "name",
+    "text": "KITBUQA",
+    "sub": "Mongol general",
+    "at": "Kitbuqa"
+   }
+  },
+  {
+   "id": "s29",
+   "at": "The Mongols want our surrender.",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "close-up of {qutuz} in a candlelit tent, cold calm stare, holding a scroll"
+  },
+  {
+   "id": "s30",
+   "at": "So what do we send back?",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "close-up of {baybars} in a candlelit tent, leaning forward eagerly with a grin"
+  },
+  {
+   "id": "s31",
+   "at": "Their messengers.",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "close-up of {qutuz} giving a cold small smirk, eyes narrowed"
+  },
+  {
+   "id": "s32",
+   "at": "September, twelve sixty.",
    "type": "route",
    "map": "levant",
    "camera": {
@@ -160,11 +344,11 @@
    },
    "route": {
     "points": [
-     "damascus",
+     "cairo",
      "ainjalut"
     ],
-    "from": "In September",
-    "to": "the Spring of Goliath"
+    "from": "September",
+    "to": "The Spring of Goliath"
    },
    "markers": [
     {
@@ -176,69 +360,144 @@
     {
      "pt": "damascus",
      "label": "MONGOLS",
-     "at": "In September"
+     "at": "September"
     }
    ]
   },
   {
-   "id": "s10",
-   "at": "the Mamluks met the Mongols",
+   "id": "s33",
+   "at": "Baybars leads the vanguard",
    "type": "image",
-   "motion": "pull_out",
-   "prompt": "two medieval armies facing each other across a green valley beside a spring at the foot of rocky hills, Mamluk cavalry with yellow banners on the left, Mongol horse archers with dark banners on the right, tense calm before battle, wide shot"
+   "motion": "pan_right",
+   "prompt": "{baybars} charging on a cream horse at the head of a few riders toward a line of {mongol}, dust flying"
   },
   {
-   "id": "s11",
-   "at": "Baybars led the vanguard",
-   "type": "image",
-   "motion": "push_in_fast",
-   "prompt": "{baybars} galloping at the head of a small vanguard of Mamluk horsemen, looking back over his shoulder as a huge Mongol cavalry charge chases them toward rocky hills, dust clouds, dynamic action"
-  },
-  {
-   "id": "s12",
-   "at": "where the main army was waiting",
-   "type": "image",
-   "motion": "tilt_up",
-   "prompt": "thousands of hidden Mamluk soldiers rising from behind a rocky ridge with yellow banners and drawn bows, ambush, dramatic low angle, afternoon sun"
-  },
-  {
-   "id": "s13",
-   "at": "The Mongol army broke",
+   "id": "s34",
+   "at": "then pretends to run away",
    "type": "image",
    "motion": "pan_left",
-   "prompt": "Mongol horsemen fleeing in chaos across a valley, dropped banners and broken lances, dust everywhere, Mamluk cavalry pursuing in the distance, no blood"
+   "prompt": "{baybars} and his riders galloping away with exaggerated fake scared faces, Baybars glancing back with a sly wink, comedic"
   },
   {
-   "id": "s14",
-   "at": "Weeks later",
+   "id": "s35",
+   "at": "And the Mongols, the people who invented",
    "type": "image",
-   "motion": "push_in",
-   "prompt": "interior of a sultan's silk campaign tent at night lit by a single oil lamp, an empty cushioned throne, a fallen golden goblet on the carpet, long shadows of armed men at the tent entrance, ominous"
+   "motion": "pan_left",
+   "prompt": "eager {mongol} galloping in pursuit, waving swords, over rolling brown hills"
   },
   {
-   "id": "s15",
-   "at": "The boy who had been sold",
+   "id": "s36",
+   "at": "They chase him straight into the hills",
    "type": "image",
    "motion": "pull_out",
-   "prompt": "{baybars} seated on a high throne in the great hall of the Cairo citadel, wearing royal robes over his armour, rows of emirs bowing before him, tall arched windows with light streaming in",
+   "prompt": "a huge Mamluk army with red and gold banners rising up from behind green hills in an ambush, the surprised Mongol riders below"
+  },
+  {
+   "id": "s37",
+   "at": "Kitbuqa is killed",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a fallen Mongol horsetail banner lying on the ground among broken arrows and a dropped fur hat, quiet battlefield at dusk"
+  },
+  {
+   "id": "s38",
+   "at": "For the first time",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "cheering Mamluk soldiers raising swords and banners on a hill, Baybars in the middle on his horse",
+   "overlay": {
+    "kind": "chip",
+    "text": "AIN JALUT \u00b7 1260",
+    "at": "For the first time"
+   }
+  },
+  {
+   "id": "s39",
+   "at": "Baybars asks for his reward",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{baybars} holding out his open hand hopefully while {qutuz} shakes his head no, arms folded"
+  },
+  {
+   "id": "s40",
+   "at": "On the ride home",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a royal hunting party riding through the desert with a falcon, {qutuz} in front, {baybars} and two friends behind him with hands on their sword hilts"
+  },
+  {
+   "id": "s41",
+   "at": "and Baybars takes the throne",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{baybars} seated on a golden throne in a palace hall with tall arches, wearing royal robes, emirs bowing",
    "overlay": {
     "kind": "chip",
     "text": "SULTAN OF EGYPT AND SYRIA",
-    "at": "now ruled"
+    "at": "Sultan of Egypt"
    }
   },
   {
-   "id": "s16",
-   "at": "For seventeen years",
+   "id": "s42",
+   "at": "He builds a relay",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a galloping messenger on a horse handing a letter to a second rider at a small relay station, carrier pigeons flying overhead"
+  },
+  {
+   "id": "s43",
+   "at": "Crusader castles fall",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a crusader stone castle on a rocky hill with Mamluk banners being raised on its towers, crusader flags falling"
+  },
+  {
+   "id": "s44",
+   "at": "When he takes Antioch",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{baybars} sitting at a low desk writing a letter with a quill, grinning smugly"
+  },
+  {
+   "id": "s45",
+   "at": "Petty.",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "a crusader prince in a white tunic with a red cross reading a letter in horror, jaw dropped"
+  },
+  {
+   "id": "s46",
+   "at": "The ending?",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{baybars} older with a grey-streaked beard at a feast table in Damascus holding a golden cup, several cups on the table",
+   "overlay": {
+    "kind": "year",
+    "text": "1277",
+    "sub": "DAMASCUS",
+    "at": "The ending?"
+   }
+  },
+  {
+   "id": "s47",
+   "at": "then drank from it himself",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "{baybars} older with a grey-streaked beard frozen with wide eyes looking down at the cup in his hand, comedic shock"
+  },
+  {
+   "id": "s48",
+   "at": "The man nobody wanted",
    "type": "image",
    "motion": "pull_out",
-   "prompt": "{baybars} on horseback on a hilltop at sunset watching his army march east across a desert plain toward distant mountains, long shadows, banners fluttering, epic and quiet",
+   "prompt": "{baybars} on a cream horse on a brown hill at sunset, three soldiers with round shields and red flags behind him",
    "overlay": {
     "kind": "end",
     "text": "BAYBARS",
-    "sub": "Sultan of Egypt · 1260 - 1277",
-    "at": "never let them"
+    "sub": "Sultan of Egypt \u00b7 1260 - 1277  \u00b7  PAPER EMPIRES",
+    "at": "stopped the army"
    }
   }
- ]
+ ],
+ "brand": "PAPER EMPIRES"
 }

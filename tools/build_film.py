@@ -137,7 +137,7 @@ def map_shot(shot, start, dur, first):
     <clipPath id="{sid}-north"><rect x="-200" y="{WIDE['northY']}" width="2400" height="2000"/></clipPath>
     <clipPath id="{sid}-spread"><circle id="{sid}-sc" cx="{pts['gib'][0]}" cy="{pts['gib'][1]}" r="0"/></clipPath>
   </defs>
-  <rect x="-500" y="-500" width="3000" height="2200" fill="#7095D2"/>
+  <rect x="-500" y="-500" width="3000" height="2200" fill="#3E5675"/>
   <path d="{WIDE['land']}" fill="none" stroke="#9FBCEB" stroke-width="26" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
   <path d="{WIDE['land']}" fill="#E4D6A2"/>
   <g clip-path="url(#{sid}-north)"><g clip-path="url(#{sid}-spread)"><path d="{WIDE['iberia']}" fill="#7EA25A"/></g></g>
@@ -259,7 +259,7 @@ def route_shot(shot, start, dur, first):
         rt = shot["route"]
         d, samp, ln = smooth_path([pts[k] for k in rt["points"]])
         routesvg = (f"<path d='{d}' fill='none' stroke='#2B2230' stroke-width='16' stroke-linecap='round' opacity='.25' id='{sid}-rsh' style='stroke-dasharray:{ln:.0f};stroke-dashoffset:{ln:.0f}'/>"
-                    f"<path id='{sid}-rt' d='{d}' fill='none' stroke='#C8322B' stroke-width='9' stroke-linecap='round' style='stroke-dasharray:{ln:.0f};stroke-dashoffset:{ln:.0f}'/>")
+                    f"<path id='{sid}-rt' d='{d}' fill='none' stroke='#B5432F' stroke-width='9' stroke-linecap='round' style='stroke-dasharray:{ln:.0f};stroke-dashoffset:{ln:.0f}'/>")
         mk = (f"<g id='{sid}-car' style='opacity:0'><circle r='34' fill='#FFD24A' opacity='.35'/><circle r='20' fill='#F2B51E' stroke='{OL}' stroke-width='6'/>"
               f"<circle r='7' fill='#FFF3B8'/></g>")
         r0, r1 = L(rt["from"]), L(rt["to"])
@@ -296,10 +296,11 @@ def route_shot(shot, start, dur, first):
 <div id="{sid}-world" class="abs" style="inset:0">
 <svg class="abs" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
   <defs><clipPath id="{sid}-landclip"><path d="{M['land']}"/></clipPath>
-    <pattern id="{sid}-dune" width="90" height="50" patternUnits="userSpaceOnUse"><path d="M0 40 q22 -14 45 0 t45 0" fill="none" stroke="#CDB57C" stroke-width="4"/></pattern></defs>
-  <rect x="-200" y="-200" width="2400" height="1500" fill="#7095D2"/>
-  <path d="{coast}" fill="none" stroke="#9FBCEB" stroke-width="22" stroke-linejoin="round"/>
-  <path d="{M['land']}" fill="#E4D6A2"/>
+    <filter id="{sid}-sh" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="7" dy="9" stdDeviation="7" flood-color="#1D1A17" flood-opacity=".45"/></filter>
+    <pattern id="{sid}-dune" width="90" height="50" patternUnits="userSpaceOnUse"><path d="M0 40 q22 -14 45 0 t45 0" fill="none" stroke="#D3B98A" stroke-width="4"/></pattern></defs>
+  <rect x="-200" y="-200" width="2400" height="1500" fill="#3E5675"/>
+  <path d="{coast}" fill="none" stroke="#56708F" stroke-width="22" stroke-linejoin="round"/>
+  <path d="{M['land']}" fill="#E9D5AC" filter="url(#{sid}-sh)"/>
   <g clip-path="url(#{sid}-landclip)"><rect x="300" y="150" width="1300" height="560" fill="url(#{sid}-dune)" opacity=".55"/></g>
   {regsvg}
   <path d="{coast}" fill="none" stroke="{OL}" stroke-width="5" stroke-linejoin="round"/>
@@ -413,6 +414,7 @@ def build():
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}">
 {hosts}      <div id="vignette" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;inset:0;z-index:90;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(30,15,10,.38) 100%)"></div>
       <div id="grain" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;inset:0;z-index:91;pointer-events:none;background:url(assets/grain.png);opacity:.07;mix-blend-mode:overlay"></div>
+      <div id="brand" class="clip" data-start="0" data-duration="{TOTAL}" data-track-index="2" style="position:absolute;right:46px;top:38px;z-index:95;pointer-events:none;font-family:Lilita;font-size:34px;letter-spacing:.08em;color:#FFF6E2;-webkit-text-stroke:7px #2B2230;paint-order:stroke fill;opacity:.85">{SB.get("brand","PAPER EMPIRES")}</div>
       <audio id="vo" class="clip" src="assets/vo.wav" data-start="{OFF}" data-track-index="3" data-volume="1"></audio>
       <audio id="music" class="clip" src="assets/music/{mu['track']}" data-start="0" data-duration="{TOTAL}" data-track-index="4" data-volume="{mu['volume']}" data-fade-in="1" data-fade-out="2.5"></audio>
 {aud}    </div>

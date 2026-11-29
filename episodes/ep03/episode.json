@@ -1,4 +1,65 @@
 {
  "ep": 3,
- "script": "In twelve fifty-eight, the Mongols destroyed Baghdad, the greatest city in the Islamic world. Two years later, their armies rode into Syria, and it looked as if nothing on Earth could stop them. But in Egypt, a man was waiting for them, a man who had once been sold in a slave market. His name was Baybars. He was born a Kipchak Turk, on the grasslands north of the Black Sea. As a boy he was captured, and sold as a slave. He ended up in Egypt, in the Mamluk corps, an army of enslaved soldiers, trained from childhood to fight. Baybars rose through its ranks, until he was one of its most feared commanders. In September twelve sixty, at a place called Ain Jalut, the Spring of Goliath, the Mamluks met the Mongols. Baybars led the vanguard, and drew the Mongols toward the hills, where the main army was waiting. The Mongol army broke. It was a rare defeat, and it stopped their advance into Egypt. Weeks later, Baybars killed the Sultan, and took the throne himself. The boy who had been sold as a slave now ruled Egypt and Syria. For seventeen years, he would fight the Mongols again and again, and he never let them take Egypt."
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "In twelve sixty, the most terrifying army on Earth sent Egypt a letter. It basically said: surrender, or we do to you what we did to Baghdad. Egypt's reply? They cut off the messengers' heads, and hung them on the city gate. And the man who would finish that fight had once been sold at a slave market. Twice. Because the first buyer returned him."
+  },
+  {
+   "speaker": "narrator",
+   "text": "Let's back up. Two years earlier, the Mongols reached Baghdad, the richest city in the Islamic world. They didn't conquer it. They erased it. Books were dumped in the river, and hundreds of thousands of people were killed. And the Caliph? According to the story, they rolled him up in a carpet and trampled him with horses, because Mongols had a rule about not spilling royal blood. Very considerate."
+  },
+  {
+   "speaker": "narrator",
+   "text": "Next stop: Syria. Aleppo falls. Damascus opens its gates without a fight. Now there's exactly one power left between the Mongols and Africa. Egypt."
+  },
+  {
+   "speaker": "narrator",
+   "text": "Meet our guy. Born on the grasslands north of the Black Sea, a Kipchak Turk. Big, loud, blue eyes, and one eye with a white spot in it. As a teenager, he's captured and sold. A buyer in Syria pays for him, takes one look at that eye, and goes: yeah, no. Refund. Imagine being returned like a broken toaster. That's Baybars."
+  },
+  {
+   "speaker": "narrator",
+   "text": "He's sold again, and ends up in Egypt, in the Mamluks. Quick explainer: Mamluks were slave soldiers. They were bought as boys, trained for years in riding, archery and killing, and then freed, and they became the toughest army in the region. Egypt's sultans thought: an army that owes us everything. What could go wrong?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "Everything. In twelve fifty, the Mamluks killed their own sultan, and Baybars was one of the men holding a sword. So by twelve sixty, Egypt is ruled by a Mamluk sultan named Qutuz, and Baybars is his most dangerous commander. Two men who don't trust each other, about to face the Mongols together. Great team building."
+  },
+  {
+   "speaker": "narrator",
+   "text": "Then, luck. The Great Khan dies, back in Mongolia. The Mongol commander, Hulegu, takes most of his army home for the succession drama, and leaves a smaller force under a general named Kitbuqa. Still dangerous. Still undefeated. Just less."
+  },
+  {
+   "speaker": "qutuz",
+   "text": "The Mongols want our surrender."
+  },
+  {
+   "speaker": "baybars",
+   "text": "So what do we send back?"
+  },
+  {
+   "speaker": "qutuz",
+   "text": "Their messengers. In pieces."
+  },
+  {
+   "speaker": "narrator",
+   "text": "September, twelve sixty. A valley called Ain Jalut. The Spring of Goliath. Fitting. Baybars leads the vanguard, starts the fight, then pretends to run away. And the Mongols, the people who invented the fake retreat, fall for a fake retreat. They chase him straight into the hills, where the main Mamluk army is waiting. Kitbuqa is killed, and the Mongol army breaks. For the first time, someone has beaten them in open battle, and made it stick."
+  },
+  {
+   "speaker": "narrator",
+   "text": "Baybars asks for his reward: Aleppo. Qutuz says no. Big mistake. On the ride home, during a hunt, Baybars and his friends kill Qutuz, and Baybars takes the throne. The refund slave is now Sultan of Egypt and Syria."
+  },
+  {
+   "speaker": "narrator",
+   "text": "And he's good at it. He rules for seventeen years. He builds a relay of horses and pigeons that gets news from Damascus to Cairo in about four days. Crusader castles fall, one after another. When he takes Antioch, he writes its prince a letter describing exactly what happened to his city, since the prince wasn't there to see it. Petty. Legendary."
+  },
+  {
+   "speaker": "narrator",
+   "text": "The ending? One popular account says Baybars poisoned a cup meant for someone else, then drank from it himself by mistake. Historians aren't sure it happened. But honestly, it's the most Baybars ending possible. The man nobody wanted stopped the army nobody could stop."
+  }
+ ],
+ "voices": {
+  "qutuz": "A cold, proud Middle Eastern sultan in his forties, deep commanding voice, speaking slowly and quietly with menace, dry and unimpressed.",
+  "baybars": "A big, rough Turkish soldier in his thirties, gruff loud voice, blunt and eager for a fight, slightly amused."
+ }
 }
