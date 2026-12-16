@@ -1,0 +1,138 @@
+[
+ {
+  "voice": "caramel-2-male",
+  "line": 0,
+  "seed": 1234,
+  "err": 0.3,
+  "seconds": 4.16,
+  "heard": "In 1932, Australia went to war against birds."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 1,
+  "seed": 697,
+  "err": 0.125,
+  "seconds": 9.44,
+  "heard": "Out West, farmers were growing wheat, then thousands of Amuse showed up and helped themselves."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 2,
+  "seed": 42,
+  "err": 0.071,
+  "seconds": 5.92,
+  "heard": "The farmers, many of them war veterans, asked for one thing, two machine guns."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 3,
+  "seed": 697,
+  "err": 0.167,
+  "seconds": 3.36,
+  "heard": "And the desk minister said, sure."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 4,
+  "seed": 42,
+  "err": 0.111,
+  "seconds": 8.48,
+  "heard": "So, in came Major Meredith with two soldiers, two machine guns, and 10 ,000 bullets. Easy job, right?"
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 5,
+  "seed": 697,
+  "err": 0.067,
+  "seconds": 7.2,
+  "heard": "The Yimiyas did not line up, they split into little groups and ran very rude."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 6,
+  "seed": 697,
+  "err": 0.0,
+  "seconds": 7.04,
+  "heard": "At a dam, the soldiers waited for a huge flock. They opened fire and the gun jammed."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 7,
+  "seed": 42,
+  "err": 0.053,
+  "seconds": 6.4,
+  "heard": "Then they mounted a gun on a truck. The truck couldn't keep up and the gunner couldn't aim."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 8,
+  "seed": 1234,
+  "err": 0.105,
+  "seconds": 6.24,
+  "heard": "six days in, two and a half thousand bullets were gone by one count. So we're just 50 emus."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 9,
+  "seed": 1234,
+  "err": 0.0,
+  "seconds": 3.84,
+  "heard": "The army pulled out, then went back for round two."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 10,
+  "seed": 697,
+  "err": 0.429,
+  "seconds": 6.24,
+  "heard": "by December Meredith claimed 986 birds, about 10 bullets each."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 11,
+  "seed": 1234,
+  "err": 0.0,
+  "seconds": 1.92,
+  "heard": "and the emus still there."
+ },
+ {
+  "voice": "caramel-2-male",
+  "line": 12,
+  "seed": 1234,
+  "err": 0.1,
+  "seconds": 5.6,
+  "heard": "Final score, amuse one army. Let's not talk about it."
+ },
+ {
+  "voice": "caramel-2-female",
+  "line": 0,
+  "seed": 42,
+  "err": 0.3,
+  "seconds": 5.12,
+  "heard": "In 1932, Australia went to war against birds."
+ },
+ {
+  "voice": "caramel-2-female",
+  "line": 1,
+  "seed": 1234,
+  "err": 0.062,
+  "seconds": 7.2,
+  "heard": "Out West, farmers were growing wheat, then thousands of emus showed up and helped themselves."
+ },
+ {
+  "voice": "caramel-2-female",
+  "line": 2,
+  "seed": 42,
+  "err": 0.071,
+  "seconds": 6.08,
+  "heard": "The farmers, many of them war veterans, asked for one thing, to machine guns."
+ },
+ {
+  "voice": "caramel-2-female",
+  "line": 3,
+  "seed": 697,
+  "err": 0.167,
+  "seconds": 2.08,
+  "heard": "And the defense minister said, sure."
+ }
+]
