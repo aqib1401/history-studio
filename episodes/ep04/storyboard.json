@@ -1,0 +1,192 @@
+{
+ "title": "The Great Emu War",
+ "voice_offset": 0.4,
+ "tail": 3.0,
+ "music": {
+  "track": "fate.mp3",
+  "volume": 0.12
+ },
+ "brand": "ERAWISE",
+ "cast": {
+  "emu": "the emu character: shaggy round body of torn dark brown paper strips, long bare slate-blue neck, small head with a big round orange eye and dark beak, long mustard-yellow legs",
+  "major": "Major Meredith: a tall proud 1932 Australian army officer with a big navy-blue paper moustache, mustard-khaki uniform with brick-red collar tabs and brown belt, brown slouch hat with one side of the brim pinned up",
+  "soldier": "a young 1932 Australian soldier in a plain mustard-khaki uniform and a brown slouch hat with one side of the brim pinned up"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "at": 0,
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a face-off: {soldier} on the left and {emu} on the right, nose to beak, glaring at each other, both large in the lower two thirds of the frame",
+   "refs": [
+    "emu"
+   ],
+   "overlay": {
+    "kind": "year",
+    "text": "1932",
+    "sub": "WESTERN AUSTRALIA",
+    "at": "In nineteen"
+   }
+  },
+  {
+   "id": "s02",
+   "at": "Against birds",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "extreme close-up portrait of {emu}, only head and neck filling the frame, one eyebrow raised, extremely smug",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s03",
+   "at": "Out west",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "a happy 1930s farmer in a brick-red shirt, navy overalls and straw hat, hands on hips, admiring a wide golden wheat field with a small wooden farmhouse and a windmill"
+  },
+  {
+   "id": "s04",
+   "at": "Then thousands",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "a huge crowd of many emus charging happily into a golden wheat field, munching wheat, crumbs and stalks flying, overlapping rows of emus stretching into the distance",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s05",
+   "at": "The farmers, many",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "three determined 1930s farmers, one wearing war medals on his jacket, standing together and pointing angrily to the side, wheat stalks chewed to stubs at their feet"
+  },
+  {
+   "id": "s06",
+   "at": "And the Defence Minister",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "a plump elderly government minister with a white moustache and navy three-piece suit, sitting at a large brown wooden desk, casually shrugging with one hand and holding a red rubber stamp in the other"
+  },
+  {
+   "id": "s07",
+   "at": "So in came",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "{major} standing in front, with two young soldiers behind him in slouch hats, an old machine gun on a tripod beside them, two wooden ammunition crates, heroic marching pose"
+  },
+  {
+   "id": "s08",
+   "at": "Easy job",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "close-up of {major}, chest puffed, winking with a very confident grin, thumbs up"
+  },
+  {
+   "id": "s09",
+   "at": "The emus did not",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "several emus sprinting away in all different directions, kicking up little paper dust clouds, {soldier} in the middle spinning around confused",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s10",
+   "at": "At a dam",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "two soldiers in slouch hats crouching hidden behind brown rocks on the left beside a machine gun on a tripod, a navy-blue water pond in the middle, a big flock of emus walking toward the water on the right",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s11",
+   "at": "and the gun jammed",
+   "type": "image",
+   "motion": "push_in_fast",
+   "prompt": "{soldier} banging his fist on a jammed machine gun on a tripod, a small puff of grey paper smoke, frustrated face, while {emu} leans in from the right and watches curiously",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s12",
+   "at": "Then they mounted",
+   "type": "image",
+   "motion": "pan_left",
+   "prompt": "an old 1930s open-back truck bouncing wildly over bumps, wheels off the ground, a soldier in the back clinging on beside a machine gun with his hat flying off, {emu} running effortlessly ahead of the truck, grinning",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s13",
+   "at": "Six days in",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{soldier} sitting sadly on an empty wooden crate, surrounded by a huge heap of small mustard-yellow empty bullet casings, holding a single brown emu feather",
+   "overlay": {
+    "kind": "chip",
+    "text": "2,500 ROUNDS FIRED",
+    "at": "two and a half"
+   }
+  },
+  {
+   "id": "s14",
+   "at": "The army pulled out",
+   "type": "image",
+   "motion": "pull_out",
+   "prompt": "an old 1930s truck with slumped soldiers driving away down a dirt road toward a setting mustard sun, {emu} in the foreground waving goodbye with one small wing",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s15",
+   "at": "By December",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{major} proudly holding up a long blank cream paper report, standing on a wooden crate, while behind him {emu} peeks over his shoulder reading it, unimpressed",
+   "refs": [
+    "emu",
+    "major"
+   ],
+   "overlay": {
+    "kind": "chip",
+    "text": "986 BIRDS (HIS COUNT)",
+    "at": "nine hundred"
+   }
+  },
+  {
+   "id": "s16",
+   "at": "And the emus",
+   "type": "image",
+   "motion": "pan_right",
+   "prompt": "many emus relaxing contentedly in a golden wheat field under a warm sun, one lying down, one chewing wheat, one sunbathing",
+   "refs": [
+    "emu"
+   ]
+  },
+  {
+   "id": "s17",
+   "at": "Final score",
+   "type": "image",
+   "motion": "push_in",
+   "prompt": "{emu} standing triumphantly on top of a broken machine gun, wearing a brown slouch hat and a gold medal on a brick-red ribbon, chin raised like a champion, centred, with wide empty space above",
+   "refs": [
+    "emu"
+   ],
+   "overlay": {
+    "kind": "end",
+    "text": "ERAWISE",
+    "sub": "HISTORY, BUT STRANGE",
+    "at": "talk about it"
+   }
+  }
+ ]
+}
