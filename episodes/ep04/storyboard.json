@@ -1,7 +1,7 @@
 {
  "title": "The Great Emu War",
  "voice_offset": 0.4,
- "tail": 3.0,
+ "tail": 2.5,
  "music": {
   "track": "fate.mp3",
   "volume": 0.12
@@ -74,14 +74,14 @@
    "id": "s07",
    "at": "So in came",
    "type": "image",
-   "motion": "pan_left",
+   "motion": "gentle",
    "prompt": "{major} standing in front, with two young soldiers behind him in slouch hats, an old machine gun on a tripod beside them, two wooden ammunition crates, heroic marching pose"
   },
   {
    "id": "s08",
    "at": "Easy job",
    "type": "image",
-   "motion": "push_in_fast",
+   "motion": "gentle",
    "prompt": "close-up of {major}, chest puffed, winking with a very confident grin, thumbs up"
   },
   {
@@ -150,7 +150,7 @@
    "id": "s15",
    "at": "By December",
    "type": "image",
-   "motion": "push_in",
+   "motion": "gentle",
    "prompt": "{major} proudly holding up a long blank cream paper report, standing on a wooden crate, while behind him {emu} peeks over his shoulder reading it, unimpressed",
    "refs": [
     "emu",
@@ -176,7 +176,7 @@
    "id": "s17",
    "at": "Final score",
    "type": "image",
-   "motion": "push_in",
+   "motion": "gentle",
    "prompt": "{emu} standing triumphantly on top of a broken machine gun, wearing a brown slouch hat and a gold medal on a brick-red ribbon, chin raised like a champion, centred, with wide empty space above",
    "refs": [
     "emu"

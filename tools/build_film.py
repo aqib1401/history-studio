@@ -97,6 +97,7 @@ def overlay(sid, ov, start, dur):
 
 # ---------------------------------------------------------------- shot types
 MOTIONS = {  # (from, to) applied to the camera wrapper
+    "gentle":       ({"scale": 1.0}, {"scale": 1.05}),
     "push_in":      ({"scale": 1.06}, {"scale": 1.17}),
     "push_in_fast": ({"scale": 1.08}, {"scale": 1.3}),
     "pull_out":     ({"scale": 1.22}, {"scale": 1.05}),
