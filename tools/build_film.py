@@ -15,7 +15,7 @@ GROUPS = json.loads((EP / "voiceover_groups.json").read_text())
 WIDE = json.loads((ROOT / "assets/maps/iberia_wide.json").read_text())
 FILM = EP / "film"
 W, H, OL = 1920, 1080, "#2B2230"
-XF = 0.45                                   # dissolve length between shots
+XF = SB.get("xfade", 0.45)                  # dissolve length between shots; 0 = hard cuts
 OFF = SB.get("voice_offset", 0.5)
 VO_END = GROUPS[-1]["end"] + OFF
 TOTAL = round(VO_END + SB.get("tail", 4.0), 2)
@@ -371,7 +371,7 @@ def build():
         t1 = starts[i + 1] if i + 1 < len(shots) else TOTAL
         dur = round(t1 - t0, 3)
         body, js = KINDS[shot["type"]](shot, t0, dur, i == 0)
-        if i:  # dissolve in over the previous shot
+        if i and XF:  # dissolve in over the previous shot
             js = f'  tl.fromTo("#{shot["id"]}-all", {{opacity:0}}, {{opacity:1, duration:{XF}, ease:"sine.inOut"}}, 0);\n' + js
         (FILM / "compositions" / f"{shot['id']}.html").write_text(scene(shot["id"], body, js))
         hosts += (f'      <div id="{shot["id"]}" data-composition-id="{shot["id"]}" data-composition-src="compositions/{shot["id"]}.html" '
