@@ -1,0 +1,15 @@
+[
+ {"tone":"serious","say":"In nineteen thirty-two, Australia went to war. <p:500> Against... birds.","cues":["In nineteen","Against"]},
+ {"tone":"normal","say":"Out west, farmers were growing wheat. Then thousands of emus showed up, and, um, helped themselves.","cues":["Out west","Then thousands"]},
+ {"tone":"normal","say":"The farmers, many of them war veterans, asked for one thing. <p:200> Machine guns.","cues":["The farmers"]},
+ {"tone":"happy","say":"And the Defence Minister said... <p:500> sure!","cues":["And the Defence"]},
+ {"tone":"normal","say":"So in came Major Meredith, with two soldiers, two machine guns, and ten thousand bullets. <p:200> Easy job, right?","cues":["So in came","Easy job"]},
+ {"tone":"happy","say":"The emus did not line up. They split into little groups, and ran. <p:200> Very rude.","cues":["The emus did"]},
+ {"tone":"serious","say":"At a dam, the soldiers waited for a huge flock. They opened fire... <p:200> and the gun jammed.","cues":["At a dam","and the gun"]},
+ {"tone":"normal","say":"Then they mounted a gun on a truck. The truck couldn't keep up, and the gunner, uh, couldn't aim.","cues":["Then they mounted"]},
+ {"tone":"normal","say":"Six days in, two and a half thousand bullets were gone. By one count, so were just... fifty emus.","cues":["Six days","two and a half"]},
+ {"tone":"normal","say":"The army pulled out. <p:500> Then went back for round two.","cues":["The army"]},
+ {"tone":"normal","say":"By December, Meredith claimed nine hundred and eighty-six birds. <p:200> About ten bullets each.","cues":["By December","nine hundred"]},
+ {"tone":"happy","say":"And the emus? <p:500> Still there.","cues":["And the emus"]},
+ {"tone":"excited","say":"Final score: Emus, one. <p:500> Army... let's not talk about it.","cues":["Final score","talk about it"]}
+]
