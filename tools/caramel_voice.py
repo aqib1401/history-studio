@@ -12,12 +12,12 @@ import modal
 
 app = modal.App("history-studio-caramel")
 vol = modal.Volume.from_name("history-models", create_if_missing=True)
-image = (modal.Image.debian_slim(python_version="3.11")
+image = (modal.Image.from_registry("nvidia/cuda:12.6.3-devel-ubuntu24.04", add_python="3.11")
          .apt_install("git", "ffmpeg", "libsndfile1")
          .pip_install("mlx[cuda12]==0.32.5", "tokenizers==0.22.2", "numpy==2.2.6", "scipy==1.15.3",
                       "soundfile==0.13.1", "pyloudnorm==0.2.0", "huggingface-hub==0.36.2", "faster-whisper")
          .run_commands("git clone https://github.com/naklecha/caramel-2 /opt/caramel")
-         .env({"HF_HOME": "/models/hf"}))
+         .env({"HF_HOME": "/models/hf", "CUDA_HOME": "/usr/local/cuda"}))
 SEEDS = (697, 42, 1234)
 
 
