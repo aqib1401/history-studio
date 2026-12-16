@@ -18,7 +18,7 @@ image = (modal.Image.from_registry("nvidia/cuda:12.9.1-devel-ubuntu24.04", add_p
                       "soundfile==0.13.1", "pyloudnorm==0.2.0", "huggingface-hub==0.36.2", "faster-whisper")
          .run_commands("git clone https://github.com/naklecha/caramel-2 /opt/caramel")
          .env({"HF_HOME": "/models/hf", "CUDA_HOME": "/usr/local/cuda"}))
-SEEDS = (697, 42, 1234)
+SEEDS = (697, 42, 1234, 7, 2024)
 
 
 def words(t):
