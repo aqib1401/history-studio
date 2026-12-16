@@ -2,26 +2,26 @@
  {
   "voice": "caramel-2-male",
   "line": 0,
-  "seed": 1234,
+  "seed": 7,
   "err": 0.3,
-  "seconds": 4.16,
+  "seconds": 4.64,
   "heard": "In 1932, Australia went to war against birds."
  },
  {
   "voice": "caramel-2-male",
   "line": 1,
-  "seed": 697,
+  "seed": 7,
   "err": 0.125,
-  "seconds": 9.44,
+  "seconds": 7.36,
   "heard": "Out West, farmers were growing wheat, then thousands of Amuse showed up and helped themselves."
  },
  {
   "voice": "caramel-2-male",
   "line": 2,
   "seed": 42,
-  "err": 0.071,
-  "seconds": 5.92,
-  "heard": "The farmers, many of them war veterans, asked for one thing, two machine guns."
+  "err": 0.0,
+  "seconds": 5.6,
+  "heard": "The farmers, many of them war veterans, asked for just one thing. Machine guns?"
  },
  {
   "voice": "caramel-2-male",
@@ -34,18 +34,18 @@
  {
   "voice": "caramel-2-male",
   "line": 4,
-  "seed": 42,
+  "seed": 2024,
   "err": 0.111,
-  "seconds": 8.48,
-  "heard": "So, in came Major Meredith with two soldiers, two machine guns, and 10 ,000 bullets. Easy job, right?"
+  "seconds": 8.32,
+  "heard": "So in came Major Meredith with two soldiers, two machine guns, and 10 ,000 bullets. Easy job, right?"
  },
  {
   "voice": "caramel-2-male",
   "line": 5,
-  "seed": 697,
+  "seed": 7,
   "err": 0.067,
-  "seconds": 7.2,
-  "heard": "The Yimiyas did not line up, they split into little groups and ran very rude."
+  "seconds": 5.6,
+  "heard": "EMUs did not line up. They split into little groups and ran. Very rude."
  },
  {
   "voice": "caramel-2-male",
@@ -58,18 +58,18 @@
  {
   "voice": "caramel-2-male",
   "line": 7,
-  "seed": 42,
+  "seed": 7,
   "err": 0.053,
-  "seconds": 6.4,
-  "heard": "Then they mounted a gun on a truck. The truck couldn't keep up and the gunner couldn't aim."
+  "seconds": 5.6,
+  "heard": "And then they mounted a gun on a truck. The truck couldn't keep up and the gunner couldn't aim."
  },
  {
   "voice": "caramel-2-male",
   "line": 8,
-  "seed": 1234,
-  "err": 0.105,
-  "seconds": 6.24,
-  "heard": "six days in, two and a half thousand bullets were gone by one count. So we're just 50 emus."
+  "seed": 697,
+  "err": 0.048,
+  "seconds": 7.68,
+  "heard": "six days in, two and a half thousand bullets were gone. And by one count, they had hit just 50 EMUs."
  },
  {
   "voice": "caramel-2-male",
@@ -106,9 +106,9 @@
  {
   "voice": "caramel-2-female",
   "line": 0,
-  "seed": 42,
+  "seed": 697,
   "err": 0.3,
-  "seconds": 5.12,
+  "seconds": 4.16,
   "heard": "In 1932, Australia went to war against birds."
  },
  {
@@ -122,10 +122,10 @@
  {
   "voice": "caramel-2-female",
   "line": 2,
-  "seed": 42,
-  "err": 0.071,
-  "seconds": 6.08,
-  "heard": "The farmers, many of them war veterans, asked for one thing, to machine guns."
+  "seed": 1234,
+  "err": 0.0,
+  "seconds": 4.96,
+  "heard": "the farmers, many of them war veterans, asked for just one thing, machine guns."
  },
  {
   "voice": "caramel-2-female",
