@@ -47,7 +47,7 @@ def keep_best(name, takes, out):
 
 @app.function(image=vox_image, gpu="L4", volumes={"/models": vol}, timeout=30 * 60)
 def vox() -> dict:
-    import soundfile as sf
+    import soundfile as sf, torch
     from faster_whisper import WhisperModel
     from voxcpm import VoxCPM
     model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
@@ -57,7 +57,8 @@ def vox() -> dict:
     for name, design in DESIGNS.items():
         takes = []
         for seed in (42, 7, 2024):
-            wav = model.generate(text=f"({design}){TEXT}", cfg_value=2.0, inference_timesteps=10, seed=seed)
+            torch.manual_seed(seed)
+            wav = model.generate(text=f"({design}){TEXT}", cfg_value=2.0, inference_timesteps=10)
             path = f"/tmp/{name}_{seed}.wav"
             sf.write(path, wav, model.tts_model.sample_rate)
             takes.append((*score(path, asr), path))
