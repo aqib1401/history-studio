@@ -1,0 +1,26 @@
+{
+ "A_vox_storyteller": {
+  "err": 0.086,
+  "heard": "In 1932, Australia went to war. Against birds, out west, farmers were growing wheat, and then thousands of emus showed up and helped themselves. So the army brought machine guns. Easy job, right?",
+  "seconds": 12.8,
+  "wpm": 159
+ },
+ "B_vox_punchy": {
+  "err": 0.086,
+  "heard": "In 1932, Australia went to war. Against birds, out west, farmers were growing wheat, and then thousands of emus showed up and helped themselves. So the army brought machine guns. Easy job, right?",
+  "seconds": 10.88,
+  "wpm": 187
+ },
+ "C_vox_woman": {
+  "err": 0.086,
+  "heard": "In 1932, Australia went to war. Against birds. Out west, farmers were growing wheat, and then thousands of emus showed up and helped themselves. So the army brought machine guns. Easy job, right?",
+  "seconds": 10.72,
+  "wpm": 190
+ },
+ "D_caramel_narrator": {
+  "err": 0.114,
+  "heard": "In 1932, Australia went to war against birds out west. Farmers were growing wheat and then thousands of Amuse showed up and helped themselves. So the army brought machine guns. Easy job, right?",
+  "seconds": 14.72,
+  "wpm": 139
+ }
+}
